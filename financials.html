@@ -2,295 +2,248 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>재무 계획 · HMK 스토리지</title>
-<meta name="description" content="매장 경제성 · 5개년 손익 · 민감도 · 위험 관리">
-<meta name="theme-color" content="#0E1829">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재무 계획 — 5개년 손익 · HMK 스토리지</title>
+<meta name="description" content="매장 1개의 경제성(CAPEX 5.0억 → 연매출 2.087억 → 회수 2.4년)이 430개로 확장될 때의 5개년 통합 손익계산서. 2027년 흑자전환, 5년 누적 순이익 4,480억 원 계획.">
+<link rel="canonical" href="https://hmk-storage.pages.dev/financials.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="HMK 스토리지">
-<meta property="og:title" content="재무 계획 · HMK 스토리지">
-<meta property="og:description" content="매장 경제성 · 5개년 손익 · 민감도 · 위험 관리">
+<meta property="og:title" content="재무 계획 — 5개년 손익 · HMK 스토리지">
+<meta property="og:description" content="매장 1개의 경제성(CAPEX 5.0억 → 연매출 2.087억 → 회수 2.4년)이 430개로 확장될 때의 5개년 통합 손익계산서. 2027년 흑자전환, 5년 누적 순이익 4,480억 원 계획.">
+<meta property="og:image" content="https://hmk-storage.pages.dev/assets/og.png">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230E1829'/><rect x='7' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='7' y='17' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='17' width='8' height='8' rx='1.5' fill='%23DE5A14'/></svg>">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<a class="skip" href="#main">본문 바로가기</a>
+<a class="skip" href="#main">본문으로 바로가기</a>
 <header class="topbar">
   <div class="topbar-in">
-    <a class="mark" href="index.html" aria-label="HMK 스토리지 홈">
-      <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
+    <a class="brand" href="index.html" aria-label="HMK 스토리지 홈">
+      <img src="assets/logo-color.png" alt="HMK 스토리지 · HMK STORAGE" width="184" height="34">
     </a>
-    <nav class="nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="business.html">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html" class="on">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
-    <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    <nav class="nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="market.html">왜 지금인가</a><a href="business.html">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html" class="on">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a></nav>
+    <a class="btn-cta" href="contact.html">사업 문의</a>
+    <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><span></span></button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="business.html">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html" class="on">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
+  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="market.html">왜 지금인가</a><a href="business.html">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html" class="on">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a><a class="d-cta" href="contact.html">사업 문의 · 협업 제안 →</a></nav>
 </header>
 <main id="main">
 <section class="plate">
-  <div class="plate-units" data-units="96" data-fill="0.5" aria-hidden="true"></div>
+  <div class="plate-deco" aria-hidden="true">
+    <span class="dmd" style="right:-150px;top:-190px;width:360px;height:360px;background:var(--orange-bg)"></span>
+    <span class="dmd sm" style="right:220px;top:52px;width:52px;height:52px;background:var(--orange);opacity:.14"></span>
+    <span class="dmd xs" style="right:120px;top:150px;width:15px;height:15px;background:var(--navy);opacity:.2"></span>
+  </div>
   <div class="wrap">
     <div class="plate-in">
       <div>
-        <p class="eyebrow">CHAPTER 07 <em>재무 계획</em></p>
-        <h1 class="h1">재무 계획</h1>
-        <p class="lead">매장 한 개의 숫자를 몇 개로 늘리느냐의 문제입니다. 2026년 30개에서 2030년 430개까지의 계획과 그 근거를 정리했습니다.</p>
+        <p class="eyebrow">CHAPTER 04 · 재무 계획 <em>Financial Plan</em></p>
+        <h1 class="h1">매장 하나의 경제성이<br>430개로 확장될 때</h1>
+        <p class="lead">5억을 넣으면 어떻게 되는가 — 매장 1개의 돈 흐름에서 출발해, 5개년 매장 확장과 통합 손익계산서까지 순서대로 보여드립니다.</p>
       </div>
-      <div class="plate-no" aria-hidden="true">07</div>
+      <div class="plate-no" aria-hidden="true">04</div>
     </div>
-    <dl class="plate-bar"><div><dt>2030년 매장 수</dt><dd class="">430<small>개</small></dd></div><div><dt>5년 누적 총매출</dt><dd class="">8,352<small>억원</small></dd></div><div><dt>5년 누적 순이익</dt><dd class="acc">4,480<small>억원</small></dd></div><div><dt>흑자 전환</dt><dd class="">2027<small>년</small></dd></div></dl>
+    <dl class="plate-bar"><div><dt>2030년 누적 매장</dt><dd>430<small>개</small></dd></div><div><dt>5개년 총매출</dt><dd>8,352<small>억 원</small></dd></div><div><dt>5년 누적 순이익</dt><dd class="acc">4,480<small>억 원</small></dd></div><div><dt>세후 흑자전환</dt><dd>2027<small>년</small></dd></div></dl>
   </div>
 </section>
 
+<!-- 매장 1개 경제성 -->
 <section class="sec">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">확장 계획 <em>Growth</em></p>
-      <h2 class="h2">해마다 <em>100개씩</em> 늘립니다</h2>
-      <p class="lead">
-        첫해는 매입과 시공만 하는 해라 적자입니다. 발행이 시작되는 2027년에 흑자로 돌아섭니다.
-      </p>
+      <p class="eyebrow">Unit Economics</p>
+      <h2 class="h2">매장 1개의 경제성 — 5억을 넣으면 어떻게 되는가</h2>
+      <p class="lead">CAPEX 5.0억 원 → 연매출 2.087억 원 → 2.4년 회수 → STO 발행 29.82억 원 → 매각차익 23.33억 원.</p>
     </div>
-
-    <div class="g g-32">
-      <div class="card rv">
-        <p class="tbl-lbl">연도별 운영 매장 수 (개)</p>
-        <div class="cols">
-          <div class="col-i"><span class="col-n">30</span><span class="col-b" data-h="10px"></span><span class="col-y">2026</span></div>
-          <div class="col-i"><span class="col-n">130</span><span class="col-b" data-h="42px" data-delay="90"></span><span class="col-y">2027</span></div>
-          <div class="col-i"><span class="col-n">230</span><span class="col-b" data-h="75px" data-delay="180"></span><span class="col-y">2028</span></div>
-          <div class="col-i"><span class="col-n">330</span><span class="col-b" data-h="107px" data-delay="270"></span><span class="col-y">2029</span></div>
-          <div class="col-i on"><span class="col-n">430</span><span class="col-b" data-h="140px" data-delay="360"></span><span class="col-y">2030</span></div>
-        </div>
-        <p class="body mt20">
-          매년 100개는 회수금이 만들어내는 숫자입니다. 매장 하나를 발행해 28.3억원을 회수하면
-          CAPEX 5억원짜리 매장 다섯 개를 지을 수 있습니다.
-          <b>확장 속도를 결정하는 것은 조달 규모가 아니라 회수 속도입니다.</b>
-        </p>
+    <div class="chain rv" style="--n:5">
+      <div class="dk">
+        <span class="ctag">투자</span>
+        <h4 class="h4">CAPEX</h4>
+        <div class="stat-v num mt8" style="color:#fff;font-size:25px">5.0<small style="color:rgba(255,255,255,.7)">억 원</small></div>
+        <ul class="mt8"><li>매입비 2.5억</li><li>시설비 2.5억</li></ul>
       </div>
-      <div class="card ink rv" data-delay="80">
-        <p class="tbl-lbl" style="color:rgba(255,255,255,.45)">연도별 요약 (억원)</p>
-        <div class="kv">
-          <div class="kv-i"><span class="kv-k">2026 · 매장 30개</span><span class="kv-v" style="color:#FF9E7A">-154.9</span></div>
-          <div class="kv-i"><span class="kv-k">2027 · 매장 130개</span><span class="kv-v">1,020.4</span></div>
-          <div class="kv-i"><span class="kv-k">2028 · 매장 230개</span><span class="kv-v">1,175.7</span></div>
-          <div class="kv-i"><span class="kv-k">2029 · 매장 330개</span><span class="kv-v">1,204.9</span></div>
-          <div class="kv-i"><span class="kv-k">2030 · 매장 430개</span><span class="kv-v">1,234.0</span></div>
-          <div class="kv-i"><span class="kv-k"><b>5년 누적 순이익</b></span><span class="kv-v acc">4,480.1</span></div>
-        </div>
-        <p class="body mt16">
-          2026년 적자는 매장 30개분 CAPEX 150억원이 한꺼번에 나가기 때문입니다.
-          계획대로 진행됐을 때의 정상적인 모습입니다.
-        </p>
+      <div>
+        <span class="ctag">운영</span>
+        <h4 class="h4">연 매출</h4>
+        <div class="stat-v num mt8" style="font-size:25px">2.087<small>억 원</small></div>
+        <ul class="mt8"><li>유효 임대면적 65%</li><li>가동률 70%</li><li>평당 월 50만 원</li></ul>
+      </div>
+      <div>
+        <span class="ctag">회수</span>
+        <h4 class="h4">회수기간</h4>
+        <div class="stat-v num mt8" style="font-size:25px">2.4<small>년</small></div>
+        <ul class="mt8"><li>임대수익만으로</li><li>원금 회수</li></ul>
+      </div>
+      <div class="hi">
+        <span class="ctag">재평가</span>
+        <h4 class="h4">STO 발행가치</h4>
+        <div class="stat-v num mt8" style="color:#fff;font-size:25px">29.82<small style="color:rgba(255,255,255,.8)">억 원</small></div>
+        <ul class="mt8"><li>임대수익 기반</li><li>자산가치 산정</li></ul>
+      </div>
+      <div class="hi">
+        <span class="ctag">차익</span>
+        <h4 class="h4">매각차익</h4>
+        <div class="stat-v num mt8" style="color:#fff;font-size:25px">23.33<small style="color:rgba(255,255,255,.8)">억 원</small></div>
+        <ul class="mt8"><li>회수금 28.33억</li><li>− CAPEX 5.0억</li></ul>
       </div>
     </div>
+    <div class="g g-11 g18 mt24">
+      <div class="rv">
+        <p class="tbl-lbl">매출 산식 · Store Revenue Formula</p>
+        <div class="fml">
+          <div class="fml-i"><div class="fml-v num">전용 100평</div><div class="fml-l">기준 면적</div></div>
+          <span class="fml-o">×</span>
+          <div class="fml-i"><div class="fml-v num">65%</div><div class="fml-l">유효 임대면적</div></div>
+          <span class="fml-o">×</span>
+          <div class="fml-i"><div class="fml-v num">70%</div><div class="fml-l">가동률</div></div>
+          <span class="fml-o">×</span>
+          <div class="fml-i"><div class="fml-v num">50만 원</div><div class="fml-l">평당 · 월</div></div>
+          <span class="fml-o">=</span>
+          <div class="fml-i res"><div class="fml-v num">연 2.087억</div><div class="fml-l">표준 매장 연매출</div></div>
+        </div>
+      </div>
+      <div class="rv">
+        <p class="tbl-lbl">표준 매장당 투자비 · CAPEX per Store</p>
+        <div class="fml">
+          <div class="fml-i"><div class="fml-v num">2.5억</div><div class="fml-l">매입비</div></div>
+          <span class="fml-o">+</span>
+          <div class="fml-i"><div class="fml-v num">2.5억</div><div class="fml-l">시설비</div></div>
+          <span class="fml-o">=</span>
+          <div class="fml-i res"><div class="fml-v num">5.0억</div><div class="fml-l">총 CAPEX</div></div>
+        </div>
+        <p class="small mt12">매입은 AI 소싱으로 감정가 대비 20% 이하, 시설은 전용면적 × 평당 350만 원 기준 유닛 시공입니다.</p>
+      </div>
+    </div>
+    <div class="card cream mt16 rv">
+      <h3 class="h4" style="color:var(--orange-d)">▸ 실측 검증 (보유 물건 3건)</h3>
+      <p class="body mt8">시설비를 전용면적 × 평당 350만 원 실측 산식으로 재산정한 결과, 회수기간은 1.4년~2.7년(3건 평균 1.9년) 내에 수렴하여 표준 회수기간 2.4년보다 오히려 짧게 나타났습니다. <a href="execution.html" style="color:var(--orange);font-weight:700">검증된 실행 보기 →</a></p>
+    </div>
+    <p class="note mt16 rv">매출 산식 · CAPEX · 회수기간은 표준 매장 기준의 예상치이며, 실제 매장별 규모 · 구조 · 입지에 따라 변동됩니다.</p>
   </div>
 </section>
 
-<section class="sec tinted">
+<!-- 5개년 매장 확장 -->
+<section class="sec warm">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">통합 손익 <em>P&amp;L 2026 – 2030</em></p>
-      <h2 class="h2">5개년 통합 손익계산서</h2>
-      <p class="lead">임대수익과 토큰증권 발행 회수금을 함께 반영한 손익입니다.</p>
+      <p class="eyebrow">Store Expansion</p>
+      <h2 class="h2">5개년 누적 매장 수 — 30개에서 <em>430개</em>로</h2>
+      <p class="lead">2026년 시범 오픈 30개 → 2027년부터 매년 100개 신규 오픈 → 2030년 누적 430개(목표치).</p>
     </div>
+    <div class="g g-21 g18">
+      <div class="card rv">
+        <p class="tbl-lbl">누적 매장 수 (개 · 목표치)</p>
+        <div class="cols c5">
+          <div class="col-i"><span class="col-n num">30</span><div class="col-b" data-h="11px"></div><span class="col-y">2026</span></div>
+          <div class="col-i"><span class="col-n num">130</span><div class="col-b" data-h="48px"></div><span class="col-y">2027</span></div>
+          <div class="col-i"><span class="col-n num">230</span><div class="col-b" data-h="86px"></div><span class="col-y">2028</span></div>
+          <div class="col-i"><span class="col-n num">330</span><div class="col-b" data-h="123px"></div><span class="col-y">2029</span></div>
+          <div class="col-i on"><span class="col-n num">430</span><div class="col-b" data-h="160px"></div><span class="col-y">2030</span></div>
+        </div>
+      </div>
+      <div class="g g14 rv">
+        <div class="card orange">
+          <p class="mono" style="color:rgba(255,255,255,.75)">2030년 최종 목표</p>
+          <div class="stat-v num mt8" style="font-size:37px;color:#fff">430<small style="color:rgba(255,255,255,.8)">개</small></div>
+          <p class="small">전국 커버리지 완성 · 누적 기준</p>
+        </div>
+        <div class="card">
+          <div class="kv">
+            <div class="kv-i"><span class="kv-k num">2026 · 수도권 앵커</span><span class="kv-v">서울 · 경기 · 인천 30개</span></div>
+            <div class="kv-i"><span class="kv-k num">2027 · STO 원년</span><span class="kv-v">광역시 확장 · 연 100개</span></div>
+            <div class="kv-i"><span class="kv-k num">2028 · 확장 가속</span><span class="kv-v">연 100개 신규</span></div>
+            <div class="kv-i"><span class="kv-k num">2029 · 전국 확장</span><span class="kv-v">연 100개 신규</span></div>
+            <div class="kv-i"><span class="kv-k num">2030 · 커버리지 완성</span><span class="kv-v acc">누적 430개 달성</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="band mt16 rv"><span>2026년 30개 시범 오픈(월 6개 × 5개월) → 2027년 토큰증권 발행 병행, 매년 100개 신규 오픈(월 10개 × 10개월) → <b>2030년 누적 430개 달성</b></span></div>
+    <div class="stats mt24 rv" style="border-bottom:0">
+      <div><div class="stat-k">매장당 CAPEX</div><div class="stat-v num">5.0<small>억 원</small></div></div>
+      <div><div class="stat-k">매장당 연매출</div><div class="stat-v num">2.087<small>억 원</small></div></div>
+      <div><div class="stat-k">기준 가동률</div><div class="stat-v num">70<small>%</small></div></div>
+      <div><div class="stat-k">표준 회수기간</div><div class="stat-v acc num">2.4<small>년</small></div></div>
+    </div>
+    <p class="note mt16 rv">상기 수치는 HMK 재무모델 기반 목표치이며 시장 상황 · 자금 조달 여건에 따라 조정될 수 있습니다.</p>
+  </div>
+</section>
 
+<!-- 5개년 손익 -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Consolidated P&amp;L</p>
+      <h2 class="h2">5개년 통합 손익계산서 (2026 ~ 2030)</h2>
+      <p class="lead">임대사업 + STO 매각차익 통합 손익 · 매장 30 → 430개 · 총매출 8,352억 원 · 2027년 흑자전환.</p>
+    </div>
     <div class="tbl-x rv">
-      <table class="tbl">
+      <table class="tbl" style="min-width:820px">
         <thead>
-          <tr>
-            <th>항목 <span style="font-weight:500;opacity:.7">(억원)</span></th>
-            <th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th class="acc">5년 합계</th>
-          </tr>
+          <tr><th>항목 (단위: 억 원)</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th class="acc">5년 합계</th></tr>
         </thead>
         <tbody>
-          <tr class="grp"><td colspan="7">매출</td></tr>
-          <tr><td>임대수익</td><td>0.0</td><td>5.6</td><td>60.9</td><td>119.3</td><td>177.8</td><td>363.6</td></tr>
-          <tr><td>STO 회수수익 <span class="mut">(발행액 × 95%)</span></td><td>0.0</td><td>1,869.7</td><td>2,039.7</td><td>2,039.7</td><td>2,039.7</td><td>7,988.8</td></tr>
-          <tr class="hl"><td>총 매출</td><td>0.0</td><td>1,875.3</td><td>2,100.6</td><td>2,159.0</td><td>2,217.5</td><td>8,352.3</td></tr>
-
-          <tr class="grp"><td colspan="7">비용</td></tr>
+          <tr class="grp"><td colspan="7">매출 (Revenue)</td></tr>
+          <tr><td>임대수익 (공유창고 임대업)</td><td>0.0</td><td>5.6</td><td>60.9</td><td>119.3</td><td>177.8</td><td>363.6</td></tr>
+          <tr><td>STO 회수수익 (발행금액 × 95%)</td><td>0.0</td><td>1,869.7</td><td>2,039.7</td><td>2,039.7</td><td>2,039.7</td><td>7,988.8</td></tr>
+          <tr class="hl"><td>총 매출 (임대 + STO)</td><td>0.0</td><td>1,875.3</td><td>2,100.6</td><td>2,159.0</td><td>2,217.5</td><td class="pos">8,352.3</td></tr>
+          <tr class="grp"><td colspan="7">매출원가 · 판관비</td></tr>
           <tr><td>임대 운영비 (OPEX)</td><td class="neg">(0.5)</td><td class="neg">(5.1)</td><td class="neg">(11.1)</td><td class="neg">(17.1)</td><td class="neg">(23.1)</td><td class="neg">(56.7)</td></tr>
-          <tr><td>매장 CAPEX <span class="mut">(매입 + 시설)</span></td><td class="neg">(150.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(2,150.0)</td></tr>
-          <tr><td>감가상각비 <span class="mut">(10년 정액)</span></td><td class="neg">(2.5)</td><td class="neg">(24.2)</td><td class="neg">(38.4)</td><td class="neg">(52.4)</td><td class="neg">(66.4)</td><td class="neg">(183.9)</td></tr>
-          <tr><td>사업준비비 <span class="mut">(일시)</span></td><td class="neg">(2.0)</td><td class="mut">—</td><td class="mut">—</td><td class="mut">—</td><td class="mut">—</td><td class="neg">(2.0)</td></tr>
-          <tr class="hl"><td>영업이익 (EBIT)</td><td class="neg">(154.9)</td><td>1,346.1</td><td>1,551.1</td><td>1,589.6</td><td>1,628.0</td><td>5,959.8</td></tr>
-
-          <tr><td>법인세 등 <span class="mut">(22% + 지방세 2.2%)</span></td><td class="mut">— 손실년</td><td class="neg">(325.7)</td><td class="neg">(375.4)</td><td class="neg">(384.7)</td><td class="neg">(394.0)</td><td class="neg">(1,479.8)</td></tr>
-          <tr class="tot"><td>당기순이익</td><td class="neg">(154.9)</td><td>1,020.4</td><td>1,175.7</td><td>1,204.9</td><td>1,234.0</td><td>4,480.1</td></tr>
+          <tr><td>STO 매각원가 (CAPEX)</td><td class="neg">(150.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(500.0)</td><td class="neg">(2,150.0)</td></tr>
+          <tr><td>감가상각비 (10년 정액)</td><td class="neg">(2.5)</td><td class="neg">(24.2)</td><td class="neg">(38.4)</td><td class="neg">(52.4)</td><td class="neg">(66.4)</td><td class="neg">(183.9)</td></tr>
+          <tr><td>사업준비비 (일시)</td><td class="neg">(2.0)</td><td class="mut">—</td><td class="mut">—</td><td class="mut">—</td><td class="mut">—</td><td class="neg">(2.0)</td></tr>
+          <tr class="hl"><td>영업이익 (EBIT)</td><td class="neg">(154.9)</td><td>1,346.1</td><td>1,551.1</td><td>1,589.6</td><td>1,628.0</td><td class="pos">5,959.8</td></tr>
+          <tr><td>법인세 등 (22% + 지방세 2.2%)</td><td class="mut">— (손실년)</td><td class="neg">(325.7)</td><td class="neg">(375.4)</td><td class="neg">(384.7)</td><td class="neg">(394.0)</td><td class="neg">(1,479.8)</td></tr>
+          <tr class="dkrow"><td>당기순이익 (Net Income)</td><td>(154.9)</td><td>1,020.3</td><td>1,175.7</td><td>1,204.9</td><td>1,234.0</td><td>4,480.0</td></tr>
+          <tr class="tot"><td>세후 기말 누적현금</td><td class="neg">(152.4)</td><td>892.0</td><td>2,106.2</td><td>3,363.5</td><td>4,663.9</td><td class="pos">4,663.9</td></tr>
         </tbody>
       </table>
     </div>
-
-    <div class="g g-11 mt24">
-      <div class="card rv">
-        <h3 class="h3">매출을 읽는 법</h3>
-        <p class="body mt12">
-          매출의 대부분은 발행 회수금이고 임대수익은 4% 수준입니다.
-          숫자만 보면 임대사업이 아니라 유동화 사업처럼 보입니다.
-        </p>
-        <p class="body mt12">
-          하지만 발행 회수금은 임대수익이 있어야만 생깁니다.
-          임대수익이 자산가치를 만들고, 그 가치가 발행 규모를 결정합니다.
-          <b>임대수익은 배당 재원, 발행 회수금은 재투자 재원</b>으로 역할이 나뉘어 있습니다.
-        </p>
-      </div>
-      <div class="card rv" data-delay="70">
-        <h3 class="h3">CAPEX를 비용으로 잡은 이유</h3>
-        <p class="body mt12">
-          매장 CAPEX는 해당 연도에 실제 지출한 금액을 그대로 반영했습니다(현금주의).
-          회계상으로는 자산으로 잡고 감가상각으로 나눠 처리하지만,
-          이 사업은 현금이 언제 얼마나 나가고 들어오는지가 핵심이라 지출 시점 기준으로 보여드립니다.
-        </p>
-        <p class="body mt12">
-          감가상각비는 별도로 함께 반영해, 두 관점을 모두 확인할 수 있게 했습니다.
-        </p>
-      </div>
+    <p class="tbl-hint">좌우로 밀어서 보세요</p>
+    <div class="g g4 mt16 rv">
+      <div class="card"><p class="mono" style="color:var(--orange)">▸ Break-even</p><h3 class="h4 mt8">2027년 세후 흑자전환</h3><p class="small mt8">Y2 순이익 1,020억 (STO 원년)</p></div>
+      <div class="card"><p class="mono" style="color:var(--orange)">▸ Revenue Mix</p><h3 class="h4 mt8">STO 96% · 임대 4%</h3><p class="small mt8">STO 매각차익 중심 통합손익</p></div>
+      <div class="card"><p class="mono" style="color:var(--orange)">▸ Margin</p><h3 class="h4 mt8">영업이익률 71.4%</h3><p class="small mt8">5년 평균 순이익률 53.6%</p></div>
+      <div class="card cream"><p class="mono" style="color:var(--orange)">▸ 5년 누적 순이익</p><h3 class="h4 mt8" style="color:var(--orange-d)">4,480억 · 현금 4,664억</h3><p class="small mt8">EXIT 준비 완료</p></div>
     </div>
-
-    <p class="note mt24 rv">
-      ※ HMK 재무모델 기준의 계획치이며 실제 결과를 보장하지 않습니다.
-      Cap Rate를 5%로 적용하면 발행단가와 회수수익이 크게 올라가지만, 본 손익은 보수적 기준인 7%를 적용했습니다.
-    </p>
+    <p class="note mt16 rv"><b>산정 기준 (재무모델 v2)</b> — CAPEX 5.0억 · 임대 2.087억/년(가동률 70%) · STO 29.82억/unit · 회수율 95% · 감가상각 10년 · 법인세 24.2%. 상기 손익은 계획 기준 예시이며 실제 결과를 보장하지 않습니다.</p>
   </div>
 </section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">민감도 <em>Sensitivity</em></p>
-      <h2 class="h2">매입 단가가 오르면 <em>얼마나 흔들립니까</em></h2>
-      <p class="lead">
-        가장 먼저 깨질 수 있는 전제가 매장당 CAPEX입니다. 세 가지 경우로 나눠 계산했습니다.
-      </p>
-    </div>
-
-    <div class="g g-11">
-      <div class="tbl-x rv">
-          <table class="tbl" style="min-width:420px">
-            <thead>
-              <tr><th>매장당 CAPEX</th><th>5년 총 CAPEX</th><th class="acc">5년 누적 순이익</th></tr>
-            </thead>
-            <tbody>
-              <tr class="tot"><td>5.0억 <span class="mut">(기준)</span></td><td>2,150억</td><td>4,480억</td></tr>
-              <tr><td>6.0억</td><td>2,580억</td><td>4,154억</td></tr>
-              <tr><td>7.0억</td><td>3,010억</td><td>3,828억</td></tr>
-            </tbody>
-          </table>
-      </div>
-      <div class="card rv" data-delay="70">
-        <h3 class="h3">읽는 법</h3>
-        <p class="body mt12">
-          매장당 CAPEX가 기준보다 1억원 늘어도 5년 누적 순이익은 약 <b>326억원</b> 줄어드는 데 그칩니다.
-          발행가치가 CAPEX가 아니라 <b>임대수익</b>으로 결정되기 때문에,
-          매입 단가가 다소 올라가도 구조 자체는 유지됩니다.
-        </p>
-        <p class="body mt12">
-          반대로 임대수익이 계획을 밑돌면 발행가치가 직접 줄어듭니다.
-          그래서 <b>가동률 70% 이상</b>인 매장만 발행 대상으로 편성합니다.
-          이 사업에서 지켜야 할 숫자는 매입가가 아니라 가동률입니다.
-        </p>
-      </div>
-    </div>
+<nav class="nextnav" aria-label="페이지 이동">
+  <div class="nextnav-in">
+    <a href="execution.html"><div class="k">← 이전</div><div class="t">03 · 검증된 실행</div></a>
+    <a href="exit.html"><div class="k">다음 →</div><div class="t">05 · 회수 구조</div></a>
   </div>
-</section>
-
-<section class="sec dark">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">위험 관리 <em>Risk</em></p>
-      <h2 class="h2">깨질 수 있는 지점과 <em>대응</em></h2>
-      <p class="lead">계획이 틀어질 수 있는 네 곳을 미리 적어둡니다.</p>
-    </div>
-
-    <div class="g g2">
-      <div class="card ink rv" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">위험 1</span>
-        <h3 class="h3 mt16">가동률이 70%에 못 미치는 경우</h3>
-        <p class="body">
-          발행가치가 임대수익에 직접 연동되므로 가장 치명적인 항목입니다.
-        </p>
-        <p class="body mt12">
-          <b>대응</b> — 가동률 70%를 넘긴 매장만 발행에 편성합니다.
-          미달 매장은 발행을 미루고 운영을 이어갑니다. 유닛 구성을 바꿔 수요에 맞추는 것도 가변형 설계를 택한 이유입니다.
-        </p>
-      </div>
-      <div class="card ink rv" data-delay="70" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">위험 2</span>
-        <h3 class="h3 mt16">매입 단가가 기준을 넘는 경우</h3>
-        <p class="body">
-          경쟁이 붙거나 시장이 회복되면 감정가 20% 조건을 맞추기 어려워집니다.
-        </p>
-        <p class="body mt12">
-          <b>대응</b> — CAPEX 6억·7억 시나리오를 함께 검증했습니다.
-          1억원이 늘어도 5년 누적 순이익 감소는 326억원 수준입니다.
-          기준을 못 맞추면 그 해 확장 속도를 늦추지, 기준을 낮추지는 않습니다.
-        </p>
-      </div>
-      <div class="card ink rv" data-delay="140" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">위험 3</span>
-        <h3 class="h3 mt16">인허가가 지연되는 경우</h3>
-        <p class="body">
-          개별 물건의 용도 적합 판단은 관할 지자체에 달려 있습니다.
-        </p>
-        <p class="body mt12">
-          <b>대응</b> — 전용 71평 설계로 제2종 근린생활시설 상한 안쪽을 유지합니다.
-          매입 전 실사 단계에서 용도지역과 건축물대장을 확인하고, 확인이 끝나지 않은 물건은 계약하지 않습니다.
-        </p>
-      </div>
-      <div class="card ink rv" data-delay="210" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">위험 4</span>
-        <h3 class="h3 mt16">발행 물량이 소화되지 않는 경우</h3>
-        <p class="body">
-          매달 발행하는 만큼 시장이 받아주지 않으면 회수 일정이 밀립니다.
-        </p>
-        <p class="body mt12">
-          <b>대응</b> — 발행 규모를 매월 6개 매장으로 나눠 한 번에 몰리지 않게 했습니다.
-          소화가 더디면 발행을 미루고 임대수익으로 버팁니다. 임대수익만으로도 매장당 2.4년이면 회수되는 구조입니다.
-        </p>
-      </div>
-    </div>
-
-    <div class="card ink mt32 rv" style="border:1px solid rgba(255,255,255,.13)">
-      <h3 class="h3">가장 큰 완충 장치는 전제를 낮게 잡은 것입니다</h3>
-      <p class="body mt12">
-        가동률 70%, 평당 임대료 50만원(업종 평균보다 14% 낮음), Cap Rate 7%(5%가 아닌).
-        세 항목 모두 유리하게 잡을 수 있었지만 그러지 않았습니다.
-        계획이 다소 밀려도 구조가 무너지지 않도록 하는 것이, 숫자를 크게 보이게 하는 것보다 중요하다고 봤습니다.
-      </p>
-    </div>
-  </div>
-</section>
+</nav>
 </main>
-<nav class="nextnav" aria-label="페이지 이동"><div class="nextnav-in"><a href="sto.html"><div class="k">이전</div><div class="t">토큰증권 구조</div></a><a href="partnership.html"><div class="k">다음</div><div class="t">협업 제안</div></a></div></nav>
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
       <div>
-        <div class="mark">
-          <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
-        </div>
-        <p class="foot-d">무인 공유창고 부동산 · 토큰증권(STO) 사업.<br>매입부터 시공, 운영, 유동화까지 한 주체가 맡습니다.</p>
+        <img class="foot-logo" src="assets/logo-white.png" alt="HMK 스토리지 · HMK STORAGE" width="194" height="36">
+        <p class="foot-d">AI 소싱으로 확보한 자산을 무인 공유창고로 전환하고, 그 임대수익을 근거로 토큰증권을 발행하는 순환 구조를 만들고 있습니다.</p>
+        <p class="foot-note">본 사이트는 HMK 스토리지의 사업 소개를 목적으로 작성되었으며, 투자 권유 또는 청약 권유를 목적으로 하지 않습니다. 수록된 매출·수익률·재무 추정치는 계획 기준 예시로 실제 결과를 보장하지 않습니다. 무단 복제·배포를 금합니다.</p>
       </div>
       <div>
-        <h5>사업 구조</h5>
-        <ul><li><a href="business.html">사업 구조</a></li><li><a href="market.html">시장과 기회</a></li><li><a href="sourcing.html">AI 소싱</a></li><li><a href="portfolio.html">보유 물건</a></li></ul>
+        <h5>Business Plan</h5>
+        <ul><li><a href="market.html">01 · 왜 지금인가</a></li><li><a href="business.html">02 · 무엇을 하는가</a></li><li><a href="execution.html">03 · 검증된 실행</a></li><li><a href="financials.html">04 · 재무 계획</a></li><li><a href="exit.html">05 · 회수 구조</a></li><li><a href="plan.html">06 · 추진 계획</a></li></ul>
       </div>
       <div>
-        <h5>재무와 협업</h5>
-        <ul><li><a href="operation.html">운영 모델</a></li><li><a href="sto.html">STO 구조</a></li><li><a href="financials.html">재무 계획</a></li><li><a href="partnership.html">협업 제안</a></li></ul>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="team.html">조직과 핵심 인력</a></li>
+          <li><a href="contact.html">사업 문의 · 협업 제안</a></li>
+          <li><a href="index.html#cycle">사업 개념도</a></li>
+        </ul>
       </div>
     </div>
-    <p class="foot-note">본 사이트의 수치는 HMK 재무모델의 표준 매장 기준 계획치이며 실제 결과를 보장하지 않습니다. 발행 시기·규모·조건은 감정평가, 시장 상황, 주관 증권사와의 협의에 따라 확정됩니다. 본 자료는 투자 권유나 청약 유인을 목적으로 하지 않습니다.</p>
     <div class="foot-b">
-      <span>&copy; <span id="yr">2026</span> HMK홀딩스그룹 · HMK 스토리지</span>
-      <span>사업계획 자료 2026</span>
+      <span>© <span id="y">2026</span> HMK 스토리지 (HMK HOLDINGS STORAGE). All rights reserved.</span>
+      <span>HMK 홀딩스그룹 · Business Plan 2026</span>
     </div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

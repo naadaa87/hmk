@@ -2,273 +2,418 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>사업 구조 · HMK 스토리지</title>
-<meta name="description" content="매입 · 상품 전환 · 유동화 세 단계와 자본 순환 사이클">
-<meta name="theme-color" content="#0E1829">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무엇을 하는가 — 사업 모델 · HMK 스토리지</title>
+<meta name="description" content="월 100만 건에서 3건으로 압축하는 AI 소싱 퍼널, 같은 1평에서 5배 임대료를 만드는 상품 설계, AIoT 무인 운영까지 HMK 스토리지의 사업 모델을 설명합니다.">
+<link rel="canonical" href="https://hmk-storage.pages.dev/business.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="HMK 스토리지">
-<meta property="og:title" content="사업 구조 · HMK 스토리지">
-<meta property="og:description" content="매입 · 상품 전환 · 유동화 세 단계와 자본 순환 사이클">
+<meta property="og:title" content="무엇을 하는가 — 사업 모델 · HMK 스토리지">
+<meta property="og:description" content="월 100만 건에서 3건으로 압축하는 AI 소싱 퍼널, 같은 1평에서 5배 임대료를 만드는 상품 설계, AIoT 무인 운영까지 HMK 스토리지의 사업 모델을 설명합니다.">
+<meta property="og:image" content="https://hmk-storage.pages.dev/assets/og.png">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230E1829'/><rect x='7' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='7' y='17' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='17' width='8' height='8' rx='1.5' fill='%23DE5A14'/></svg>">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<a class="skip" href="#main">본문 바로가기</a>
+<a class="skip" href="#main">본문으로 바로가기</a>
 <header class="topbar">
   <div class="topbar-in">
-    <a class="mark" href="index.html" aria-label="HMK 스토리지 홈">
-      <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
+    <a class="brand" href="index.html" aria-label="HMK 스토리지 홈">
+      <img src="assets/logo-color.png" alt="HMK 스토리지 · HMK STORAGE" width="184" height="34">
     </a>
-    <nav class="nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="business.html" class="on">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
-    <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    <nav class="nav" aria-label="주요 메뉴"><a href="index.html">홈</a><a href="market.html">왜 지금인가</a><a href="business.html" class="on">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a></nav>
+    <a class="btn-cta" href="contact.html">사업 문의</a>
+    <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><span></span></button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="business.html" class="on">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
+  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="market.html">왜 지금인가</a><a href="business.html" class="on">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a><a class="d-cta" href="contact.html">사업 문의 · 협업 제안 →</a></nav>
 </header>
 <main id="main">
 <section class="plate">
-  <div class="plate-units" data-units="96" data-fill="0.5" aria-hidden="true"></div>
+  <div class="plate-deco" aria-hidden="true">
+    <span class="dmd" style="right:-150px;top:-190px;width:360px;height:360px;background:var(--orange-bg)"></span>
+    <span class="dmd sm" style="right:220px;top:52px;width:52px;height:52px;background:var(--orange);opacity:.14"></span>
+    <span class="dmd xs" style="right:120px;top:150px;width:15px;height:15px;background:var(--navy);opacity:.2"></span>
+  </div>
   <div class="wrap">
     <div class="plate-in">
       <div>
-        <p class="eyebrow">CHAPTER 01 <em>사업 구조</em></p>
-        <h1 class="h1">사업 구조</h1>
-        <p class="lead">매입해서 상품으로 바꾸고 유동화하는 세 단계가 하나의 순환으로 이어집니다. 매장 한 개의 숫자를 따라가면 전체 구조가 보입니다.</p>
+        <p class="eyebrow">CHAPTER 02 · 무엇을 하는가 <em>Business Model</em></p>
+        <h1 class="h1">AI로 싸게 사고,<br>무인 공유창고로 비싸게 운영합니다</h1>
+        <p class="lead">소싱 · 상품 설계 · 운영의 세 가지 역량이 결합된 구조입니다. 월 100만 건의 매물을 3건으로 압축하는 AI 소싱, 같은 1평에서 5배 임대료를 만드는 상품 설계, 그리고 앱에서 잠금장치까지 이어지는 AIoT 무인 운영을 차례로 설명합니다.</p>
       </div>
-      <div class="plate-no" aria-hidden="true">01</div>
+      <div class="plate-no" aria-hidden="true">02</div>
     </div>
-    <dl class="plate-bar"><div><dt>표준 매장 CAPEX</dt><dd class="">5.0<small>억원</small></dd></div><div><dt>연 임대수익</dt><dd class="">2.087<small>억원</small></dd></div><div><dt>산정 자산가치</dt><dd class="">29.8<small>억원</small></dd></div><div><dt>단순 회수기간</dt><dd class="acc">2.4<small>년</small></dd></div></dl>
+    <dl class="plate-bar"><div><dt>AI 매물 수집</dt><dd>월 100<small>만 건</small></dd></div><div><dt>평당 임대료</dt><dd class="acc">일반 상가의 5<small>배</small></dd></div><div><dt>운영 관리비</dt><dd>타 업종의 1/10</dd></div><div><dt>고객 재이용률</dt><dd>95<small>%↑</small></dd></div></dl>
   </div>
 </section>
 
+<!-- AI 소싱 퍼널 -->
 <section class="sec">
   <div class="wrap">
-    <div class="g g-32">
-      <div class="rv">
-        <p class="eyebrow">한 문장으로 <em>In One Sentence</em></p>
-        <h2 class="h2 mt16">값이 내려앉은 상가를 감정가의 20% 이하로 사서,<br>
-          무인 공유창고로 바꾸고, <em>토큰증권으로 유동화해</em> 투입금을 회수하는 사업입니다.</h2>
-        <p class="lead mt20">
-          부동산 사업처럼 보이지만 실제로는 세 개의 사업이 겹쳐 있습니다. 싸게 사는 소싱 능력,
-          그 공간을 돈이 되는 상품으로 바꾸는 운영 능력, 그리고 만들어진 가치를 현금으로 바꾸는 금융 구조입니다.
-          어느 하나만 빠져도 순환이 끊깁니다.
-        </p>
+    <div class="sec-head rv">
+      <p class="eyebrow">AI Prop-Tech Sourcing</p>
+      <h2 class="h2">월 100만 건에서 3건으로 — AI 프롭테크 소싱 퍼널</h2>
+      <p class="lead">국내 최초 AI 기반 물건 자동 소싱 플랫폼으로 감정가 대비 20% 이하 매입을 실현합니다.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step s1" style="--w:100%"><b>STEP 01</b><span class="t">AI 크롤링</span><span class="n num">월 100만 건</span><span class="d">국내 부동산 사이트 30여 개 자동 수집 · DB화 (일 5만 건)</span></div>
+      <div class="step s2" style="--w:87%"><b>STEP 02</b><span class="t">조건 필터링</span><span class="n num">200여 개 조건값</span><span class="d">용도 · 상권 · 인구 · 매입가 등 200여 개 조건값 자동 적용</span></div>
+      <div class="step s3" style="--w:74%"><b>STEP 03</b><span class="t">현장 검증</span><span class="n num">실사 500건</span><span class="d">100여 명의 내 · 외부 전문 인력을 현장에 투입해 분업 실사</span></div>
+      <div class="step s4" style="--w:61%"><b>STEP 04</b><span class="t">권리 분석</span><span class="n num">선별 3~10건</span><span class="d">복잡한 권리 문제를 확인 · 해결하여 100% 정상화</span></div>
+      <div class="step s5" style="--w:48%"><b>STEP 05</b><span class="t">협상 · 매입</span><span class="n num">최종 3건</span><span class="d">숙련된 협상으로 감정가 대비 20% 이하 매입 확정</span></div>
+    </div>
+    <div class="g g4 mt24 rv">
+      <div class="card warmc">
+        <h3 class="h4">온라인 소스</h3>
+        <ul class="mt8" style="display:grid;gap:4px">
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>경 · 공매 — 법원 · 온비드 · 신탁회사</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>네이버 부동산</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>공실닷컴 · 상가닷컴 등</li>
+        </ul>
       </div>
-      <div class="card ink rv" data-delay="80">
-        <div class="quote" style="border-color:var(--orange-2)">
-          <p>같은 건물이라도 그 안에 무엇을 담느냐에 따라 임대수익이 달라지고, 임대수익이 달라지면 자산가치가 달라집니다.</p>
-          <cite>HMK홀딩스그룹 회장 김재동</cite>
-        </div>
+      <div class="card warmc">
+        <h3 class="h4">상가 알고리즘 (필터링)</h3>
+        <ul class="mt8" style="display:grid;gap:4px">
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>주거인구 · 오피스인구</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>1인 가구수 · 3040 인구</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>매입가격 외 10여 개 항목</li>
+        </ul>
+      </div>
+      <div class="card warmc">
+        <h3 class="h4">상품 적합도</h3>
+        <ul class="mt8" style="display:grid;gap:4px">
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>공유창고 · 공유오피스</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>MSO · 영화관 등</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>상품별 적합 입지 매칭</li>
+        </ul>
+      </div>
+      <div class="card warmc">
+        <h3 class="h4">입지조건 · 매입 기준가</h3>
+        <ul class="mt8" style="display:grid;gap:4px">
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>지역별 차등 기준 적용</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>시세 대비 매입가 비율</li>
+          <li class="small" style="position:relative;padding-left:11px"><span style="position:absolute;left:0;color:var(--orange)">·</span>200여 조건값 자동 적용</li>
+        </ul>
       </div>
     </div>
+    <p class="note mt16 rv">소싱 실적 수치는 회사 내부 기준 예시이며, 시장 상황에 따라 변동될 수 있습니다.</p>
   </div>
 </section>
 
-<section class="sec tinted">
+<!-- 플랫폼 설계도 -->
+<section class="sec warm">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">3단 구조 <em>Three Layers</em></p>
-      <h2 class="h2">사는 일, 바꾸는 일, 파는 일</h2>
-      <p class="lead">세 층이 각각 어떤 문제를 푸는지 정리했습니다.</p>
+      <p class="eyebrow">Platform Architecture</p>
+      <h2 class="h2">AI 프롭테크 플랫폼 설계도</h2>
+      <p class="lead">30개 이상 부동산 정보 사이트의 매물을 AI가 자동 수집 · 정규화하여 HMK 통합 데이터베이스에 저장하고, 분석과 의사결정까지 연결합니다.</p>
     </div>
-    <div class="g g3">
+    <div class="chain rv" style="--n:4">
+      <div>
+        <span class="nbadge">01</span><span class="ctag">30+ Sites</span>
+        <h4 class="h4">데이터 소스</h4>
+        <ul class="mt8"><li>법원경매정보 · 온비드</li><li>네이버 부동산 · 직방 · 디스코</li><li>밸류맵 · 상가114 · 네모</li><li>수협 NPL · UAMCO · 부동산플래닛</li><li>외 30개 이상 사이트 상시 수집</li></ul>
+      </div>
+      <div class="hi">
+        <span class="nbadge" style="background:#fff;color:var(--orange)">02</span><span class="ctag">AI Engine</span>
+        <h4 class="h4">AI 통합 수집 엔진</h4>
+        <ul class="mt8"><li>일 5만 건 · 월 100만 건 수집</li><li>① 데이터 정규화</li><li>② 중복 제거</li><li>다수 플랫폼 API 실시간 접속</li></ul>
+      </div>
+      <div class="dk">
+        <span class="nbadge" style="background:#fff;color:var(--navy)">03</span><span class="ctag">PostgreSQL</span>
+        <h4 class="h4">HMK 통합 Database</h4>
+        <ul class="mt8"><li>모든 매물 데이터를 단일 DB에 통합 저장</li><li>백업 · 모니터링 · 최적화</li><li>지속적인 DB 품질 관리</li></ul>
+      </div>
+      <div>
+        <span class="nbadge">04</span><span class="ctag">Service</span>
+        <h4 class="h4">관리 · 활용</h4>
+        <ul class="mt8"><li>매물 검색 · 시세 통계 · 리포트</li><li>API 연동 · 관리자 데이터 서비스</li><li>축적 데이터 기반 투자 · 업무 판단 지원</li></ul>
+      </div>
+    </div>
+    <div class="fx g8 fw mt16 rv">
+      <span class="mono" style="align-self:center">수집 대상 ·</span>
+      <span class="chip">주거용</span><span class="chip">상업용</span><span class="chip">토지</span><span class="chip">공장</span>
+      <span class="chip">공매</span><span class="chip">경매</span><span class="chip">일반매물</span><span class="chip">NPL</span>
+    </div>
+    <div class="band mt16 rv"><span>수집 → 정규화 → 통합 저장 → 분석까지, <b>매입 의사결정이 하나의 데이터 파이프라인 위에서</b> 이루어집니다.</span></div>
+  </div>
+</section>
+
+<!-- 상품 설계 -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Product Design</p>
+      <h2 class="h2">같은 1평, <em>5배의 임대료</em> — 공간을 상품으로 재설계</h2>
+      <p class="lead">같은 면적에 무엇을 담느냐에 따라 수익이 달라집니다. 임대 상품 자체를 다르게 설계했습니다.</p>
+    </div>
+    <div class="g g-11 g18">
       <div class="card rv">
-        <span class="step-no">LAYER 01</span>
-        <h3 class="h3">매입 — 싸게 사는 문제</h3>
-        <p class="body">
-          창고는 층 조건이 임대료에 거의 영향을 주지 않습니다. 그래서 지하나 상층부처럼
-          일반 임차인이 기피해 값이 가장 많이 빠진 자리를 고를 수 있습니다.
-          같은 건물에서 가장 싼 층을 사서 가장 높은 평당 임대료를 받는 구조입니다.
-        </p>
-        <a class="go" href="sourcing.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:12.5px;font-weight:700;color:var(--orange)">소싱 프로세스 →</a>
-      </div>
-      <div class="card rv" data-delay="70">
-        <span class="step-no">LAYER 02</span>
-        <h3 class="h3">상품 전환 — 돈이 되게 하는 문제</h3>
-        <p class="body">
-          철제 유닛으로 면적을 잘게 나누고 무인 운영 설비를 넣습니다.
-          사람이 상주하지 않고, 경기와 유동인구에 크게 좌우되지 않으며,
-          좁은 면적에서도 임대 단가를 높일 수 있는 상품입니다.
-        </p>
-        <a class="go" href="operation.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:12.5px;font-weight:700;color:var(--orange)">운영 모델 →</a>
-      </div>
-      <div class="card rv" data-delay="140">
-        <span class="step-no">LAYER 03</span>
-        <h3 class="h3">유동화 — 회수하는 문제</h3>
-        <p class="body">
-          임대수익이 붙은 매장은 수익환원법으로 값이 다시 매겨집니다.
-          그 가치를 토큰증권으로 발행하면 자산을 팔지 않고도 현금을 회수할 수 있습니다.
-          회수한 돈이 다음 매장의 재원이 됩니다.
-        </p>
-        <a class="go" href="sto.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:12.5px;font-weight:700;color:var(--orange)">STO 구조 →</a>
-      </div>
-    </div>
-
-    <div class="card acc mt32 rv">
-      <h3 class="h3">상품이 자산가치를 규정합니다 <span class="mono" style="margin-left:8px">Product-Defined Asset</span></h3>
-      <p class="body mt12">
-        보통은 좋은 자산을 산 다음 무엇을 채울지 고민합니다. HMK는 순서가 반대입니다.
-        무인 공유창고라는 상품을 먼저 정의하고, 그 상품이 가장 잘 굴러가는 조건을 매입 기준으로 삼습니다.
-        <b>상품이 먼저 정의되어야 매입 기준이 성립합니다.</b>
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">자본 순환 <em>Capital Cycle</em></p>
-      <h2 class="h2">5억원이 <em>28억원이 되어</em> 돌아옵니다</h2>
-      <p class="lead">
-        표준 매장 한 개를 기준으로 한 바퀴를 따라가 보겠습니다. 각 단계의 숫자는 뒤에 나오는 재무 계획의 출발점이기도 합니다.
-      </p>
-    </div>
-
-    <div class="rows rv">
-      <div class="row-i">
-        <span class="badge">01</span>
-        <div>
-          <h4 class="h4">저가 매입 — 2.5억원</h4>
-          <p class="body">
-            공실이 길어져 호가가 무너진 물건을 감정가의 20% 이하에 삽니다.
-            창고는 층수와 전면 노출의 영향을 거의 받지 않기 때문에, 일반 업종이 들어오기 어려운 자리일수록
-            매입 단가와 수익률의 격차가 벌어집니다.
-          </p>
-        </div>
-      </div>
-      <div class="row-i">
-        <span class="badge">02</span>
-        <div>
-          <h4 class="h4">창고 시공 — 2.5억원 <span class="chip" style="margin-left:6px">누계 CAPEX 5.0억</span></h4>
-          <p class="body">
-            전용 71평을 40실 내외의 가변형 철제 유닛으로 채웁니다.
-            전용 평당 350만원을 기준으로 잡았고, 출입통제·CCTV·관제 연동과 라운지 구성까지 포함한 금액입니다.
-            철제 유닛은 내용연수가 10~20년이라 중간에 리모델링 비용이 다시 들지 않습니다.
-          </p>
-        </div>
-      </div>
-      <div class="row-i">
-        <span class="badge">03</span>
-        <div>
-          <h4 class="h4">임대 운영 — 연 2.087억원</h4>
-          <p class="body">
-            전용면적 전부를 임대할 수는 없습니다. 통로와 라운지를 빼면 임대가능 면적은 70% 수준이고,
-            거기에 가동률 70%와 평당 월 50만원을 곱한 값입니다. 적용 임대료는 업종 평균보다 14% 낮게 잡았습니다.
-          </p>
-          <div class="fml mt16">
-            <div class="fml-i"><div class="fml-v">71<span style="font-size:12px">평</span></div><div class="fml-l">전용면적</div></div>
-            <span class="fml-o">×</span>
-            <div class="fml-i"><div class="fml-v">70<span style="font-size:12px">%</span></div><div class="fml-l">임대가능</div></div>
-            <span class="fml-o">×</span>
-            <div class="fml-i"><div class="fml-v">70<span style="font-size:12px">%</span></div><div class="fml-l">가동률</div></div>
-            <span class="fml-o">×</span>
-            <div class="fml-i"><div class="fml-v">50<span style="font-size:12px">만</span></div><div class="fml-l">평당 월 임대료</div></div>
-            <span class="fml-o">×</span>
-            <div class="fml-i"><div class="fml-v">12<span style="font-size:12px">개월</span></div><div class="fml-l">연 환산</div></div>
-            <span class="fml-o">=</span>
-            <div class="fml-i res"><div class="fml-v">2.087억</div><div class="fml-l">연 임대수익</div></div>
+        <p class="tbl-lbl">유닛 설계 · 1평 = 0.3평 × 9유닛</p>
+        <div class="fx ai g18 fw" style="justify-content:center;padding:10px 0 4px">
+          <div style="text-align:center">
+            <div style="width:96px;height:96px;border:2px solid var(--line);border-radius:10px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--body-c)">1평</div>
+            <p class="small mt8">일반 상가</p>
+          </div>
+          <div style="font-size:22px;font-weight:800;color:var(--orange)">›</div>
+          <div style="text-align:center">
+            <div style="width:96px;height:96px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:4px">
+              <i style="background:var(--orange);border-radius:4px"></i><i style="background:var(--orange);border-radius:4px"></i><i style="background:var(--orange);border-radius:4px"></i>
+              <i style="background:var(--orange);border-radius:4px"></i><i style="background:var(--orange-l);border-radius:4px"></i><i style="background:var(--orange);border-radius:4px"></i>
+              <i style="background:var(--orange);border-radius:4px"></i><i style="background:var(--orange);border-radius:4px"></i><i style="background:var(--orange);border-radius:4px"></i>
+            </div>
+            <p class="small mt8">9유닛 · 3분할 × 3단</p>
           </div>
         </div>
-      </div>
-      <div class="row-i">
-        <span class="badge">04</span>
-        <div>
-          <h4 class="h4">가치 재평가 — 29.8억원</h4>
-          <p class="body">
-            상업용 부동산은 옆 건물이 얼마에 팔렸는지가 아니라 그 공간이 매년 얼마를 버는지로 값이 매겨집니다.
-            연 임대수익 2.087억원을 Cap Rate 7%로 나누면 29.82억원이 나옵니다.
-            5%를 적용하면 41.7억원까지 올라가지만, 본 계획은 보수적인 7%를 기준으로 삼았습니다.
-          </p>
+        <div class="kv mt12">
+          <div class="kv-i"><span class="kv-k">유닛당 월 임대료</span><span class="kv-v num">8만 원</span></div>
+          <div class="kv-i"><span class="kv-k">1평 기준 합계</span><span class="kv-v num">9 × 8만 = 72만 원</span></div>
+          <div class="kv-i"><span class="kv-k">크기별 구성 감안 평균 실현</span><span class="kv-v acc num">50만 원 / 평 · 월</span></div>
         </div>
       </div>
-      <div class="row-i acc">
-        <span class="badge acc">05</span>
-        <div>
-          <h4 class="h4">토큰증권 발행 — 28.3억원 회수</h4>
-          <p class="body">
-            산정된 자산가치를 좌 단위로 쪼개 발행합니다. 발행 대금에서 수수료와 비용을 뺀 회수율을 95%로 잡았습니다.
-            자산을 매각하는 것이 아니라 지분을 나누는 것이므로, 매장은 그대로 HMK가 운영합니다.
-            회수한 28.3억원은 CAPEX 5억원짜리 매장 다섯 개를 새로 지을 재원이 됩니다.
-          </p>
+      <div class="g g14 rv">
+        <div class="card">
+          <p class="mono">일반 상가</p>
+          <div class="stat-v num mt8" style="font-size:33px">10<small>만원 / 평 · 월</small></div>
+          <p class="small">시장 표준 임대료 (참고 수치)</p>
         </div>
+        <div class="card orange">
+          <p class="mono" style="color:rgba(255,255,255,.78)">무인 공유창고 (본 사업 모델)</p>
+          <div class="stat-v num mt8" style="font-size:33px;color:#fff">50<small style="color:rgba(255,255,255,.8)">만원 / 평 · 월</small></div>
+          <p class="small">업종 평균 58.4만 원 대비 보수적으로 적용한 수치</p>
+        </div>
+        <p class="note">참고 — 지하철 물품보관 락커는 유닛당 6만 원 × 49개, 평당 294만 원 수준입니다.</p>
       </div>
     </div>
-
-    <div class="callout mt32 rv">
-      <h3 class="h3">한 바퀴에 매장이 <em>다섯 배</em>가 됩니다. 이 사업의 성장은 대출이 아니라 회수 속도에서 나옵니다.</h3>
-      <a class="btn btn-p" href="sto.html">발행 구조 보기</a>
+    <div class="g g-21 g18 mt16">
+      <div class="card rv">
+        <p class="tbl-lbl">같은 전용 71평, 담는 콘텐츠에 따른 연 임대수익 차이</p>
+        <div class="tbl-x" style="border:0">
+          <table class="tbl" style="min-width:460px">
+            <thead><tr><th>구분</th><th>일반 상가 임대</th><th class="acc">무인 공유창고</th></tr></thead>
+            <tbody>
+              <tr><td>평당 월 임대료</td><td>6만 원</td><td class="pos">50만 원</td></tr>
+              <tr><td>유효 임대면적</td><td>71평 (100%)</td><td class="pos">32.3평 (45.5%)</td></tr>
+              <tr><td>월 임대수익</td><td>426만 원</td><td class="pos">1,615만 원</td></tr>
+              <tr class="hl"><td>연 임대수익</td><td>5,112만 원</td><td class="pos">1.94억 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card navy rv" style="display:flex;flex-direction:column;justify-content:center">
+        <p class="mono" style="color:var(--orange-l)">연 임대수익 격차</p>
+        <div class="stat-v num mt8" style="font-size:47px;color:#fff">3.79<small style="font-size:19px;color:rgba(255,255,255,.75)">배</small></div>
+        <p class="small mt12">공유창고는 통로를 제외한 유닛면적 65% × 가동률 70% = 전체의 45.5%만 반영한 보수적 기준입니다.</p>
+      </div>
     </div>
+    <div class="g g-21 g18 mt16">
+      <div class="card rv">
+        <p class="tbl-lbl">공유창고 업종 평균 평당 가격 (원 / 평 · 월)</p>
+        <div class="bars">
+          <div><div class="bar-h"><span class="bar-n">동종업체 A</span></div><div class="bar-row"><div class="bar-t"><div class="bar-f" data-w="100%"></div></div><span class="bar-v num">59.9만</span></div></div>
+          <div><div class="bar-h"><span class="bar-n">동종업체 B</span></div><div class="bar-row"><div class="bar-t"><div class="bar-f" data-w="97%"></div></div><span class="bar-v num">58.4만</span></div></div>
+          <div><div class="bar-h"><span class="bar-n">동종업체 C</span></div><div class="bar-row"><div class="bar-t"><div class="bar-f" data-w="95%"></div></div><span class="bar-v num">57.0만</span></div></div>
+          <div><div class="bar-h"><span class="bar-n">업종 평균</span></div><div class="bar-row"><div class="bar-t"><div class="bar-f acc" data-w="97%"></div></div><span class="bar-v acc num">58.4만</span></div></div>
+          <div><div class="bar-h"><span class="bar-n">일반 상가</span></div><div class="bar-row"><div class="bar-t"><div class="bar-f br" data-w="17%"></div></div><span class="bar-v num">10.0만</span></div></div>
+        </div>
+      </div>
+      <div class="card cream rv" style="display:flex;flex-direction:column;justify-content:center">
+        <p class="mono" style="color:var(--orange)">본 사업계획의 적용 기준</p>
+        <div class="stat-v acc num mt8" style="font-size:37px">50<small style="color:var(--orange)">만원 / 평 · 월</small></div>
+        <p class="body mt8">경쟁사 공개 자료 기준 업종 평균은 평당 58.4만 원 — 이보다 약 14% 낮은 수치를 적용해 매출 추정의 보수성을 확보했습니다.</p>
+      </div>
+    </div>
+    <p class="note mt16 rv">[조사 방법] 경쟁사 IR 자료 · 웹페이지 · 상품안내자료(브로슈어 · 팸플릿) · 전문 자료(국내 셀프스토리지 시장전망, imarc)를 종합하여 산정했습니다.</p>
   </div>
 </section>
 
-<section class="sec tinted">
+<!-- 세 고객군 -->
+<section class="sec warm">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">전제 <em>Assumptions</em></p>
-      <h2 class="h2">모든 계산이 딛고 선 숫자</h2>
-      <p class="lead">사이트 전반의 수치는 아래 표준 매장 한 개를 기준으로 계산했습니다.</p>
+      <p class="eyebrow">Main Target Consumer</p>
+      <h2 class="h2">수납 수요가 구조적으로 발생하는 세 고객군</h2>
+      <p class="lead">무인 공유창고를 주로 이용하는 고객은 뚜렷하게 세 부류로 나뉩니다.</p>
     </div>
-    <div class="g g-11">
-      <div class="card rv">
-        <p class="tbl-lbl">매장 전제</p>
-        <div class="kv">
-          <div class="kv-i"><span class="kv-k">전용면적</span><span class="kv-v">71평</span></div>
-          <div class="kv-i"><span class="kv-k">매입비</span><span class="kv-v">2.50억원</span></div>
-          <div class="kv-i"><span class="kv-k">시설비 (전용평 × 350만원)</span><span class="kv-v">2.50억원</span></div>
-          <div class="kv-i"><span class="kv-k">총 투입 CAPEX</span><span class="kv-v acc">5.00억원</span></div>
-          <div class="kv-i"><span class="kv-k">감가상각</span><span class="kv-v">10년 정액</span></div>
-        </div>
+    <div class="g g3 rv">
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">01</span><span class="mono">Single Household</span></div>
+        <h3 class="h3 mt16">1인 가구 및 소형 주거 거주자</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>원룸 · 오피스텔 · 소형 아파트 등 생활용품을 둘 공간이 부족한 1인 가구</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>의류 · 가구 등 계절별로 쓰지 않는 물건을 안전하게 보관하려는 수요</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>1인 가구 비중이 전체의 약 1/3 이상, 그중 절반 이상이 40㎡ 이하 거주</li>
+        </ul>
+        <p class="chip mt16">연중 안정적인 기본 수요층</p>
       </div>
-      <div class="card rv" data-delay="70">
-        <p class="tbl-lbl">운영·발행 전제</p>
-        <div class="kv">
-          <div class="kv-i"><span class="kv-k">임대가능 면적 비율</span><span class="kv-v">70%</span></div>
-          <div class="kv-i"><span class="kv-k">가동률</span><span class="kv-v">70%</span></div>
-          <div class="kv-i"><span class="kv-k">평당 월 임대료</span><span class="kv-v">50만원</span></div>
-          <div class="kv-i"><span class="kv-k">Cap Rate</span><span class="kv-v">7% <span style="font-weight:500;color:var(--mute)">(보수 적용)</span></span></div>
-          <div class="kv-i"><span class="kv-k">발행 회수율</span><span class="kv-v acc">95%</span></div>
-        </div>
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge nv">02</span><span class="mono">Hobby &amp; Leisure</span></div>
+        <h3 class="h3 mt16">취미 생활 인구</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>텐트 · 캠핑 소품 · 골프 클럽 등 부피가 크고 고가인 장비를 쓰는 취미 인구</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>계절이나 주말에만 쓰는 레저 장비를 집이나 차 트렁크에 두기 애매한 경우</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>한정판 피규어 · 레코드 · 와인 등 고가 수집품 보관 공간이 필요한 경우</li>
+        </ul>
+        <p class="chip mt16">객단가가 높고 장기 이용 성향</p>
+      </div>
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">03</span><span class="mono">E-commerce Seller</span></div>
+        <h3 class="h3 mt16">이커머스 셀러</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>네이버 스마트스토어 · 쿠팡 등에서 온라인 판매를 하는 소규모 셀러</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>재고를 쌓기 어렵고 입출고를 위해 도심 인근 소형 물류거점(MFC)이 필요한 경우</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>대형 3PL은 비용 부담이 커 소규모 창고(Last Mile)를 필요로 하는 경우</li>
+        </ul>
+        <p class="chip mt16">B2B 성격의 장기 계약 수요</p>
       </div>
     </div>
-    <p class="note mt24 rv">
-      ※ 실제 매장은 규모와 구조, 입지에 따라 위 기준에서 벗어납니다. 이미 확보한 세 건은 가격보다 입지를 우선한
-      앵커 물건이라 표준보다 투입이 큽니다. 편차는 <a href="portfolio.html" style="color:var(--orange);font-weight:700">보유 물건</a> 페이지에서
-      실증 데이터로 비교했습니다.
-    </p>
+    <div class="band mt16 rv"><span>세 고객군 모두 <b>"한 번 맡기면 잘 옮기지 않는"</b> 특성을 갖습니다. 이것이 고객 재이용률 약 95%, 이탈률 5% 미만이라는 안정적인 임대 현금흐름의 근거입니다.</span></div>
   </div>
 </section>
+
+<!-- 경쟁력 -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">4-Pillar Competitive Dashboard</p>
+      <h2 class="h2">HMK 스토리지의 차별점 — 수익 구조와 공간 운영의 격차</h2>
+      <p class="lead">과감한 초기 유닛 투자, 소유 직영 체제(가맹수수료 0%), 가변형 유닛 공간 최적화가 타사 대비 2~3배 매출과 1/10 수준의 운영비를 만듭니다.</p>
+    </div>
+    <div class="g g2 rv">
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">01</span><span class="mono">Asset &amp; Operation</span></div>
+        <h3 class="h3 mt16">소유 직영 및 운영 효율화</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>부동산 직접 매입 — 시세 20% 이하 매입 후 전환 (가맹수수료 0%)</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>건축법 개정 대응으로 철거 리스크 차단</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>100% 무인 운영(운영비 1/10) · 월 / 연 정기 결제</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">02</span><span class="mono">Unit Automation</span></div>
+        <h3 class="h3 mt16">유닛 운영 자동화</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>업계 최초 가변형 유닛 — 고객 니즈에 맞춰 크기 조절, 공실 최소화</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>동일 매장 내 유휴공간 최소화로 공간 효율 극대화</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>초기 2배 투자 → 유닛 120개 이상 설치 (타사 50~70개)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">03</span><span class="mono">Durability</span></div>
+        <h3 class="h3 mt16">인테리어 및 시설 내구성</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>100% 고내구성 철제 구조물 유닛 시공으로 영구적 내구성 확보</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>월평균 2~3회의 낮은 출입 빈도로 손상 최소화</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>유지보수 최소화(10~20년), 리모델링 · 추가비용 원천 차단</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="fx jb ai g10"><span class="nbadge">04</span><span class="mono">Community &amp; Amenity</span></div>
+        <h3 class="h3 mt16">커뮤니티 및 고객 편의공간</h3>
+        <ul class="mt12" style="display:grid;gap:7px">
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>짐 보관을 '별도의 개인 공간'으로 가치 격상 (인테리어 1.2억 투자)</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>자투리 유휴공간을 프리미엄 라운지로 전환</li>
+          <li class="body" style="position:relative;padding-left:13px"><span style="position:absolute;left:0;color:var(--orange)">·</span>스타일러 · 파우더룸 · 패킹테이블 · 음료데스크 등 편의시설</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card navy mt16 rv" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+      <div style="flex:1;min-width:260px">
+        <div class="fx ai g10"><span class="nbadge">05</span><h3 class="h3" style="color:#fff">STO · 토큰증권 발행 가능 <em>(2026.1.15 법제화)</em></h3></div>
+        <p class="body mt8">자산의 소유와 운영이 일체화되어 있어 토큰증권 발행이 가능합니다.</p>
+      </div>
+      <div class="kv" style="min-width:280px;flex:1">
+        <div class="kv-i"><span class="kv-k">자사</span><span class="kv-v acc">자산 소유 + 운영 일체 → 발행 가능</span></div>
+        <div class="kv-i"><span class="kv-k">경쟁사</span><span class="kv-v" style="color:rgba(255,255,255,.66)">가맹 위주로 소유 · 운영 분리 → 발행 불가</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AIoT 무인 플랫폼 -->
+<section class="sec warm">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">AIoT Platform</p>
+      <h2 class="h2">AIoT 무인 플랫폼 — 앱에서 잠금장치까지 5단계</h2>
+      <p class="lead">무인화로 수익성은 높이고 리스크는 낮추는 운영 인프라를 자체 설계하고 자체 운영합니다.</p>
+    </div>
+    <div class="chain rv" style="--n:5">
+      <div>
+        <span class="nbadge">01</span><span class="ctag">iOS · Android</span>
+        <h4 class="h4">모바일 앱</h4>
+        <ul class="mt8"><li>고객이 전용 앱에서 '열기' 터치</li><li>백엔드 API로 개폐 요청 전송</li></ul>
+      </div>
+      <div>
+        <span class="nbadge">02</span><span class="ctag">Node.js API</span>
+        <h4 class="h4">백엔드 서버</h4>
+        <ul class="mt8"><li>요청 수신 · 본인 인증</li><li>락커 이용 권한 확인</li><li>MQTT 브로커로 명령 발행</li></ul>
+      </div>
+      <div class="hi">
+        <span class="nbadge" style="background:#fff;color:var(--orange)">03</span><span class="ctag">Mosquitto</span>
+        <h4 class="h4">MQTT 브로커</h4>
+        <ul class="mt8"><li>클라이언트 메시지 중계</li><li>지정 토픽으로 ESP32에 전달</li></ul>
+      </div>
+      <div>
+        <span class="nbadge">04</span><span class="ctag">ESP32</span>
+        <h4 class="h4">IoT 제어 보드</h4>
+        <ul class="mt8"><li>Wi-Fi · 브로커 상시 연결</li><li>토픽 구독 · 명령 수신</li><li>릴레이 제어 신호 출력</li></ul>
+      </div>
+      <div class="dk">
+        <span class="nbadge" style="background:#fff;color:var(--navy)">05</span><span class="ctag">Relay · Lock</span>
+        <h4 class="h4">잠금장치 · 릴레이</h4>
+        <ul class="mt8"><li>릴레이 작동</li><li>잠금 해제 · 도어 오픈</li></ul>
+      </div>
+    </div>
+    <div class="fx g8 fw mt16 rv">
+      <span class="mono" style="align-self:center">통신 프로토콜 ·</span>
+      <span class="chip">① HTTPS · POST /open-lock</span><span class="chip">② MQTT 발행 · lock/1/open</span>
+      <span class="chip">③ MQTT 구독 · Wi-Fi</span><span class="chip">④ GPIO 신호 → 잠금 해제</span>
+    </div>
+    <div class="g g4 mt16 rv">
+      <div class="card"><h3 class="h4" style="color:var(--orange)">◆ 출입통제</h3><p class="body mt8">QR 코드 / Face ID 비대면 원격 출입 관리</p></div>
+      <div class="card"><h3 class="h4" style="color:var(--orange)">◆ 환경 제어</h3><p class="body mt8">온도 · 습도 자동 조절로 최적 보관 환경 유지</p></div>
+      <div class="card"><h3 class="h4" style="color:var(--orange)">◆ 보안 관제</h3><p class="body mt8">AI CCTV 이상 감지 · 24시간 실시간 모니터링</p></div>
+      <div class="card"><h3 class="h4" style="color:var(--orange)">◆ 전용 앱</h3><p class="body mt8">예약부터 결제, 이용까지 One-Stop 모바일 서비스</p></div>
+    </div>
+    <div class="band mt16 rv"><span>표준 MQTT 프로토콜 기반의 자체 설계 아키텍처 — <b>신규 매장도 동일 구조로 복제하여 100% 무인 운영을 확장</b>합니다.</span></div>
+  </div>
+</section>
+<nav class="nextnav" aria-label="페이지 이동">
+  <div class="nextnav-in">
+    <a href="market.html"><div class="k">← 이전</div><div class="t">01 · 왜 지금인가</div></a>
+    <a href="execution.html"><div class="k">다음 →</div><div class="t">03 · 검증된 실행</div></a>
+  </div>
+</nav>
 </main>
-<nav class="nextnav" aria-label="페이지 이동"><div class="nextnav-in"><a href="index.html"><div class="k">이전</div><div class="t">HMK 스토리지</div></a><a href="market.html"><div class="k">다음</div><div class="t">시장과 기회</div></a></div></nav>
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
       <div>
-        <div class="mark">
-          <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
-        </div>
-        <p class="foot-d">무인 공유창고 부동산 · 토큰증권(STO) 사업.<br>매입부터 시공, 운영, 유동화까지 한 주체가 맡습니다.</p>
+        <img class="foot-logo" src="assets/logo-white.png" alt="HMK 스토리지 · HMK STORAGE" width="194" height="36">
+        <p class="foot-d">AI 소싱으로 확보한 자산을 무인 공유창고로 전환하고, 그 임대수익을 근거로 토큰증권을 발행하는 순환 구조를 만들고 있습니다.</p>
+        <p class="foot-note">본 사이트는 HMK 스토리지의 사업 소개를 목적으로 작성되었으며, 투자 권유 또는 청약 권유를 목적으로 하지 않습니다. 수록된 매출·수익률·재무 추정치는 계획 기준 예시로 실제 결과를 보장하지 않습니다. 무단 복제·배포를 금합니다.</p>
       </div>
       <div>
-        <h5>사업 구조</h5>
-        <ul><li><a href="business.html">사업 구조</a></li><li><a href="market.html">시장과 기회</a></li><li><a href="sourcing.html">AI 소싱</a></li><li><a href="portfolio.html">보유 물건</a></li></ul>
+        <h5>Business Plan</h5>
+        <ul><li><a href="market.html">01 · 왜 지금인가</a></li><li><a href="business.html">02 · 무엇을 하는가</a></li><li><a href="execution.html">03 · 검증된 실행</a></li><li><a href="financials.html">04 · 재무 계획</a></li><li><a href="exit.html">05 · 회수 구조</a></li><li><a href="plan.html">06 · 추진 계획</a></li></ul>
       </div>
       <div>
-        <h5>재무와 협업</h5>
-        <ul><li><a href="operation.html">운영 모델</a></li><li><a href="sto.html">STO 구조</a></li><li><a href="financials.html">재무 계획</a></li><li><a href="partnership.html">협업 제안</a></li></ul>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="team.html">조직과 핵심 인력</a></li>
+          <li><a href="contact.html">사업 문의 · 협업 제안</a></li>
+          <li><a href="index.html#cycle">사업 개념도</a></li>
+        </ul>
       </div>
     </div>
-    <p class="foot-note">본 사이트의 수치는 HMK 재무모델의 표준 매장 기준 계획치이며 실제 결과를 보장하지 않습니다. 발행 시기·규모·조건은 감정평가, 시장 상황, 주관 증권사와의 협의에 따라 확정됩니다. 본 자료는 투자 권유나 청약 유인을 목적으로 하지 않습니다.</p>
     <div class="foot-b">
-      <span>&copy; <span id="yr">2026</span> HMK홀딩스그룹 · HMK 스토리지</span>
-      <span>사업계획 자료 2026</span>
+      <span>© <span id="y">2026</span> HMK 스토리지 (HMK HOLDINGS STORAGE). All rights reserved.</span>
+      <span>HMK 홀딩스그룹 · Business Plan 2026</span>
     </div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

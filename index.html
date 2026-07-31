@@ -2,356 +2,398 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HMK 스토리지 — 무인 공유창고 부동산 · 토큰증권(STO) 사업</title>
-<meta name="description" content="값이 내려앉은 상가를 무인 공유창고로 바꾸고, 토큰증권으로 유동화하는 사업">
-<meta name="theme-color" content="#0E1829">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HMK 스토리지 · 무인 공유창고 × AI 프롭테크 × 토큰증권(STO)</title>
+<meta name="description" content="AI로 감정가 대비 20% 이하에 매입하고 무인 공유창고로 운영한 뒤, 임대수익 기반 자산가치로 토큰증권을 발행해 회수·재투자하는 HMK 스토리지의 순환형 자산 성장 구조를 소개합니다.">
+<link rel="canonical" href="https://hmk-storage.pages.dev/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="HMK 스토리지">
-<meta property="og:title" content="HMK 스토리지 — 무인 공유창고 부동산 · 토큰증권(STO) 사업">
-<meta property="og:description" content="값이 내려앉은 상가를 무인 공유창고로 바꾸고, 토큰증권으로 유동화하는 사업">
+<meta property="og:title" content="HMK 스토리지 · 무인 공유창고 × AI 프롭테크 × 토큰증권(STO)">
+<meta property="og:description" content="AI로 감정가 대비 20% 이하에 매입하고 무인 공유창고로 운영한 뒤, 임대수익 기반 자산가치로 토큰증권을 발행해 회수·재투자하는 HMK 스토리지의 순환형 자산 성장 구조를 소개합니다.">
+<meta property="og:image" content="https://hmk-storage.pages.dev/assets/og.png">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230E1829'/><rect x='7' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='7' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='7' y='17' width='8' height='8' rx='1.5' fill='%23fff'/><rect x='17' y='17' width='8' height='8' rx='1.5' fill='%23DE5A14'/></svg>">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<a class="skip" href="#main">본문 바로가기</a>
+<a class="skip" href="#main">본문으로 바로가기</a>
 <header class="topbar">
   <div class="topbar-in">
-    <a class="mark" href="index.html" aria-label="HMK 스토리지 홈">
-      <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
+    <a class="brand" href="index.html" aria-label="HMK 스토리지 홈">
+      <img src="assets/logo-color.png" alt="HMK 스토리지 · HMK STORAGE" width="184" height="34">
     </a>
-    <nav class="nav" aria-label="주요 메뉴"><a href="index.html" class="on">홈</a><a href="business.html">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
-    <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    <nav class="nav" aria-label="주요 메뉴"><a href="index.html" class="on">홈</a><a href="market.html">왜 지금인가</a><a href="business.html">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a></nav>
+    <a class="btn-cta" href="contact.html">사업 문의</a>
+    <button class="burger" aria-expanded="false" aria-controls="drawer" aria-label="메뉴 열기"><span></span></button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html" class="on">홈</a><a href="business.html">사업 구조</a><a href="market.html">시장과 기회</a><a href="sourcing.html">AI 소싱</a><a href="portfolio.html">보유 물건</a><a href="operation.html">운영 모델</a><a href="sto.html">STO 구조</a><a href="financials.html">재무 계획</a><a href="partnership.html">협업 제안</a></nav>
+  <nav class="drawer" id="drawer" aria-label="모바일 메뉴"><a href="index.html" class="on">홈</a><a href="market.html">왜 지금인가</a><a href="business.html">무엇을 하는가</a><a href="execution.html">검증된 실행</a><a href="financials.html">재무 계획</a><a href="exit.html">회수 구조</a><a href="plan.html">추진 계획</a><a href="team.html">조직</a><a class="d-cta" href="contact.html">사업 문의 · 협업 제안 →</a></nav>
 </header>
 <main id="main">
+
+<!-- ============ 히어로 ============ -->
 <section class="hero">
-  <div class="plate-units" data-units="120" data-fill="0.42" aria-hidden="true"></div>
+  <div class="plate-deco" aria-hidden="true">
+    <span class="dmd" style="right:-210px;top:-230px;width:520px;height:520px;background:var(--orange-bg)"></span>
+    <span class="dmd" style="right:-140px;bottom:-300px;width:460px;height:460px;background:var(--orange);opacity:.93"></span>
+    <span class="dmd sm" style="right:330px;top:120px;width:74px;height:74px;background:var(--navy)"></span>
+    <span class="dmd xs" style="right:250px;top:330px;width:17px;height:17px;background:var(--orange)"></span>
+    <span class="dmd xs" style="right:470px;top:60px;width:12px;height:12px;background:#C58B54"></span>
+  </div>
   <div class="wrap">
     <div class="hero-in">
-      <div>
-        <span class="hero-tag">HMK Storage · Business Plan 2026</span>
-        <h1 class="h1">값이 내려앉은 공간을,<br><em>매달 돈이 들어오는 자산</em>으로.</h1>
-        <p class="hero-sub">
-          감정가 아래로 떨어진 상가를 사서 무인 공유창고로 바꿉니다. 임대수익이 붙으면 그만큼 자산가치가 다시 매겨지고,
-          그 가치를 토큰증권으로 발행해 넣은 돈을 회수합니다. 회수한 돈은 그대로 다음 매장으로 들어갑니다.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-p" href="business.html">사업 구조 보기</a>
-          <a class="btn btn-g" href="financials.html">재무 계획 보기</a>
-        </div>
+      <span class="hero-tag">HMK 스토리지 · Business Plan 2026</span>
+      <h1 class="h1">공실을, 매달 수익이 나오는<br><em>자산으로 바꾸는 일</em>을 합니다.</h1>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-sub">AI로 감정가의 20% 이하에 사서, 무인 공유창고로 평당 임대료를 5배로 끌어올립니다. 그 임대수익으로 다시 평가된 자산가치를 근거로 토큰증권(STO)을 발행해 투자금을 회수하고, 회수한 돈은 다음 매장으로 들어갑니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="contact.html">사업 문의 · 협업 제안</a>
+        <a class="btn btn-o" href="#cycle">사업 개념도 보기</a>
       </div>
-
-      <div class="split">
-        <div class="split-h">
-          <span>매장 하나를 나누는 방식</span>
-          <span>표준 매장 기준</span>
-        </div>
-        <div class="split-row">
-          <div class="split-k">공간<small>Space</small></div>
-          <div class="split-v">
-            <span class="n">1<small>개 매장 · 전용 71평</small></span>
-            <div class="units split-cells" style="grid-template-columns:repeat(1,1fr);max-width:26px" data-units="1" data-fill="1"></div>
-          </div>
-        </div>
-        <div class="split-row">
-          <div class="split-k">보관 유닛<small>Units</small></div>
-          <div class="split-v">
-            <span class="n">40<small>실 내외로 분할</small></span>
-            <div class="units split-cells" style="grid-template-columns:repeat(20,1fr)" data-units="40" data-fill="0.7"></div>
-          </div>
-        </div>
-        <div class="split-row">
-          <div class="split-k">발행 좌수<small>Tokens</small></div>
-          <div class="split-v">
-            <span class="n">298<small>만 좌 · 29.8억원</small></span>
-            <div class="units split-cells" style="grid-template-columns:repeat(40,1fr)" data-units="80" data-fill="1"></div>
-          </div>
-        </div>
-        <p class="split-note">
-          큰 공간을 잘게 나눠 파는 것이 이 사업의 전부입니다.
-          <b>창고는 면적을 나누고, 토큰증권은 소유권을 나눕니다.</b>
-        </p>
+      <div class="hero-chips">
+        <span class="chip acc">무인 공유창고</span>
+        <span class="chip acc">AI 프롭테크</span>
+        <span class="chip acc">토큰증권 (STO)</span>
+        <span class="chip">임대수익(Cap Rate) 기반 자산가치 평가</span>
       </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="v num">430<small>개</small></div><div class="k">2030년 누적 매장 목표</div></div>
+      <div class="hstat"><div class="v num">4,480<small>억</small></div><div class="k">5년 누적 순이익 계획</div></div>
+      <div class="hstat"><div class="v num">2027.02</div><div class="k">토큰증권 발행 개시</div></div>
     </div>
   </div>
 </section>
 
+<!-- ============ 여섯 개의 숫자 ============ -->
 <section class="sec">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">세 가지 질문 <em>Three Questions</em></p>
-      <h2 class="h2">이 사업을 처음 보는 분이 던지는 질문은<br>결국 세 가지입니다</h2>
-      <p class="lead">순서대로 답하도록 사이트를 구성했습니다. 궁금한 지점부터 바로 들어가셔도 됩니다.</p>
+      <p class="eyebrow">Business Highlights</p>
+      <h2 class="h2">여섯 개의 숫자로 보는 HMK 스토리지</h2>
+      <p class="lead">저가 매입, 고수익 상품, 명확한 회수 구조가 하나의 사업 모델로 연결되어 있습니다.</p>
     </div>
-    <div class="g g3">
-      <a class="card link-card rv" href="sourcing.html">
-        <span class="step-no">질문 01</span>
-        <h3 class="h3">정말 싸게 살 수 있습니까</h3>
-        <p class="body">AI가 월 100만 건을 훑고 현장 실사로 걸러 최종 세 건만 삽니다. 이미 확보한 물건 세 건이 그 결과입니다.</p>
-        <span class="go">소싱 프로세스와 매입 기준</span>
-      </a>
-      <a class="card link-card rv" data-delay="70" href="operation.html">
-        <span class="step-no">질문 02</span>
-        <h3 class="h3">사서 돈이 됩니까</h3>
-        <p class="body">같은 자리라도 창고로 바꾸면 평당 임대료가 다섯 배가 됩니다. 사람이 상주하지 않아 운영비도 열에 하나 수준입니다.</p>
-        <span class="go">운영 모델과 수익 구조</span>
-      </a>
-      <a class="card link-card rv" data-delay="140" href="sto.html">
-        <span class="step-no">질문 03</span>
-        <h3 class="h3">넣은 돈을 회수할 수 있습니까</h3>
-        <p class="body">임대수익이 붙은 매장의 자산가치를 토큰증권으로 발행합니다. 매각하지 않고 자산을 유지한 채 현금을 회수합니다.</p>
-        <span class="go">발행 구조와 회수 경로</span>
-      </a>
+    <div class="g g3 rv">
+      <div class="card">
+        <p class="mono" style="color:var(--orange)">◆ 감정가 대비 매입가</p>
+        <div class="stat-v acc num mt8" style="font-size:37px">20% <small style="font-size:17px;color:var(--orange)">이하</small></div>
+        <p class="small mt8">AI 소싱과 협상으로 확보하는 매입 단가</p>
+      </div>
+      <div class="card">
+        <p class="mono" style="color:var(--orange)">◆ 일반 상가 대비 평당 임대료</p>
+        <div class="stat-v acc num mt8" style="font-size:37px">5<small style="font-size:17px;color:var(--orange)">배</small></div>
+        <p class="small mt8">무인 공유창고 상품 설계로 만드는 수익 격차</p>
+      </div>
+      <div class="card navy">
+        <p class="mono" style="color:var(--orange-l)">◆ 표준 매장 투자금 회수기간</p>
+        <div class="stat-v num mt8" style="font-size:37px;color:#fff">2.4<small style="font-size:17px;color:rgba(255,255,255,.75)">년</small></div>
+        <p class="small mt8">CAPEX 5.0억 · 연매출 2.087억 기준</p>
+      </div>
+      <div class="card">
+        <p class="mono" style="color:var(--orange)">◆ 2030년 누적 매장 목표</p>
+        <div class="stat-v acc num mt8" style="font-size:37px">430<small style="font-size:17px;color:var(--orange)">개</small></div>
+        <p class="small mt8">2026년 30개 → 매년 100개 신규 오픈</p>
+      </div>
+      <div class="card navy">
+        <p class="mono" style="color:var(--orange-l)">◆ 4개년 STO 발행 계획</p>
+        <div class="stat-v num mt8" style="font-size:37px;color:#fff">8,409<small style="font-size:17px;color:rgba(255,255,255,.75)">억</small></div>
+        <p class="small mt8">282 units · 회수율 95% 기준</p>
+      </div>
+      <div class="card">
+        <p class="mono" style="color:var(--orange)">◆ 5년 누적 순이익 계획</p>
+        <div class="stat-v acc num mt8" style="font-size:37px">4,480<small style="font-size:17px;color:var(--orange)">억</small></div>
+        <p class="small mt8">2027년 흑자전환 · 5년 평균 순이익률 53.6%</p>
+      </div>
+    </div>
+    <div class="card cream mt16 rv">
+      <h3 class="h4" style="color:var(--orange-d)">▸ 사업 구조 요약</h3>
+      <ul class="mt12" style="display:grid;gap:8px">
+        <li class="body" style="position:relative;padding-left:17px"><span style="position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg);border-radius:1.5px"></span>싸게 사는 것이 아니라 임대상품을 먼저 설계하고 사는 구조 — 상품이 자산 가치를 규정합니다.</li>
+        <li class="body" style="position:relative;padding-left:17px"><span style="position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg);border-radius:1.5px"></span>실물 매장의 임대수익이 자산가치 산정의 근거가 되고, 그 자산가치가 곧 토큰증권 발행 규모가 됩니다.</li>
+        <li class="body" style="position:relative;padding-left:17px"><span style="position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--orange);transform:rotate(45deg);border-radius:1.5px"></span>매입 → 운영 → 재평가 → 발행 → 재투자로 이어지는 자산 순환 구조가 확장의 동력입니다.</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="sec tinted">
+<!-- ============ 사업 개념도 ============ -->
+<section class="sec warm" id="cycle">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">자본 순환 <em>Capital Cycle</em></p>
-      <h2 class="h2">한 바퀴 돌 때마다 <em>매장이 늘어납니다</em></h2>
-      <p class="lead">
-        표준 매장 한 개에 5억원을 넣으면 연 2억원의 임대수익이 생기고, 그 수익을 근거로 산정한 자산가치를
-        토큰증권으로 발행해 28억원을 회수합니다. 이 사업의 핵심은 마지막 화살표에 있습니다.
-      </p>
+      <p class="eyebrow">One-Page Cycle Model</p>
+      <h2 class="h2">HMK 스토리지 토큰증권(STO) 사업 개념도</h2>
+      <p class="lead">싸게 사고, 비싸게 운영하고, STO로 유동화해 다시 매입하는 순환형 자산 성장 구조입니다.</p>
     </div>
-
-    <div class="cycle rv">
-      <div class="cyc">
-        <div class="cyc-no">STEP 01</div>
-        <div class="cyc-t">저가 매입</div>
-        <p class="cyc-d">공실이 길어진 지하·상층부 상가를 감정가의 20% 이하에 삽니다. 창고 용도에는 층 조건이 거의 영향을 주지 않습니다.</p>
-        <div class="cyc-v"><div class="cyc-k">매입비</div><div class="cyc-n">2.5<small>억원</small></div></div>
+    <div class="rv">
+      <div class="cyc2">
+        <article>
+          <header class="o"><span class="no">01</span><h3>부동산 초저가 매입</h3><span class="tag">Acquisition</span></header>
+          <ul>
+            <li>AI 부동산 소싱 플랫폼으로 매물 자동 수집</li>
+            <li>적합성 · 권리분석 · 현장검증 3단 스크리닝</li>
+            <li>숙련된 HMK 전문가의 협상 및 매입</li>
+          </ul>
+          <p class="strip">중대 하자 물건을 배제하고 100% 정상화한 물건만 매입합니다.</p>
+        </article>
+        <article>
+          <header class="n"><span class="no">02</span><h3>무인 · 고수익 모델 장착</h3><span class="tag">Operation</span></header>
+          <ul>
+            <li>무인 공유창고 운영으로 유닛 효율 극대화</li>
+            <li>평당 임대료 대폭 상승 (일반 상가 대비 5배)</li>
+            <li>AIoT 관제 기반 무인 운영</li>
+          </ul>
+          <p class="strip">공유창고 · 공유오피스 · MSO 등 고수익 모델을 개발해 보유합니다.</p>
+        </article>
+        <article>
+          <header class="o"><span class="no">03</span><h3>자산가치 상승 · STO 발행</h3><span class="tag">Valuation &amp; Issuance</span></header>
+          <ul>
+            <li>실현 임대수익 기반으로 자산가치 산정</li>
+            <li>Cap Rate 7% 내외 적용</li>
+            <li>자산 5~10개 단위로 토큰증권 발행 · 분기 배당</li>
+          </ul>
+          <p class="strip">실물자산 기반 STO 발행으로 안정적 배당과 유동화 자금을 확보합니다.</p>
+        </article>
+        <article>
+          <header class="n"><span class="no">04</span><h3>회수 자금 재투자</h3><span class="tag">Reinvestment</span></header>
+          <ul>
+            <li>발행금액의 95%를 회수해 신규 매장에 재투입</li>
+            <li>CAPEX 대비 높은 운영수익률 확보</li>
+            <li>자산가치 상승분을 매각차익으로 실현</li>
+          </ul>
+          <p class="strip">반복할수록 자산 규모와 수익 기반이 함께 커지는 구조입니다.</p>
+        </article>
+        <div class="cyc2-center" aria-hidden="true">순환형<br>자산 성장</div>
       </div>
-      <div class="cyc">
-        <div class="cyc-no">STEP 02</div>
-        <div class="cyc-t">창고 시공</div>
-        <p class="cyc-d">전용 71평을 가변형 철제 유닛으로 채웁니다. 출입통제와 관제 설비까지 포함한 금액입니다.</p>
-        <div class="cyc-v"><div class="cyc-k">시설비 · 누계 CAPEX 5.0억</div><div class="cyc-n">2.5<small>억원</small></div></div>
-      </div>
-      <div class="cyc">
-        <div class="cyc-no">STEP 03</div>
-        <div class="cyc-t">임대 운영</div>
-        <p class="cyc-d">임대가능 면적 70%, 가동률 70%, 평당 월 50만원을 적용한 보수적인 기준입니다.</p>
-        <div class="cyc-v"><div class="cyc-k">연 임대수익</div><div class="cyc-n">2.087<small>억원</small></div></div>
-      </div>
-      <div class="cyc">
-        <div class="cyc-no">STEP 04</div>
-        <div class="cyc-t">가치 재평가</div>
-        <p class="cyc-d">거래사례가 아니라 수익환원법으로 값을 매깁니다. 임대수익을 Cap Rate 7%로 나눈 값입니다.</p>
-        <div class="cyc-v"><div class="cyc-k">산정 자산가치</div><div class="cyc-n">29.8<small>억원</small></div></div>
-      </div>
-      <div class="cyc">
-        <div class="cyc-no">STEP 05</div>
-        <div class="cyc-t">토큰증권 발행</div>
-        <p class="cyc-d">한 번에 크게 발행하지 않고 매달 나눠 발행합니다. 자산은 그대로 두고 현금만 회수합니다.</p>
-        <div class="cyc-v"><div class="cyc-k">회수금 · 회수율 95%</div><div class="cyc-n">28.3<small>억원</small></div></div>
-      </div>
-    </div>
-    <div class="loop rv">
-      <span class="loop-k">재투자</span>
-      <p class="loop-t">매장 하나를 회수하면 <b>다음 매장 다섯 개</b>를 지을 재원이 됩니다. <span class="mono">28.3억 ÷ 5.0억</span></p>
-    </div>
-
-    <p class="note mt24 rv">
-      ※ 표준 매장 1개 기준입니다. CAPEX 5.0억(매입 2.5억 + 시설 2.5억) · 전용 71평 · 임대가능 70% · 가동률 70% ·
-      평당 월 50만원 · Cap Rate 7% · 발행 회수율 95%. 계획치이며 실제 결과를 보장하지 않습니다.
-    </p>
-  </div>
-</section>
-
-<section class="sec dark">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">왜 지금인가 <em>Timing</em></p>
-      <h2 class="h2">가격, 규제, 수요<br><em>세 가지가 동시에 맞물렸습니다</em></h2>
-    </div>
-    <div class="g g3">
-      <div class="card ink rv" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">가격</span>
-        <h3 class="h3 mt16">상가값이 내려앉은 국면</h3>
-        <p class="body">
-          분양가의 절반까지 떨어진 감정가에서, 다시 그보다 낮은 가격에 살 수 있는 구간입니다.
-          같은 물건을 몇 년 전 가격으로는 만들 수 없는 수익률이 지금은 나옵니다.
-        </p>
-      </div>
-      <div class="card ink rv" data-delay="70" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">규제</span>
-        <h3 class="h3 mt16">2025년 8월 건축법 개정</h3>
-        <p class="body">
-          공유보관시설의 설치 근거가 명확해지면서 제2종 근린생활시설 상한이 303평으로 정해졌습니다.
-          HMK는 처음부터 전용 71평 설계라 이 규제가 오히려 진입장벽이 됩니다.
-        </p>
-      </div>
-      <div class="card ink rv" data-delay="140" style="border:1px solid rgba(255,255,255,.13)">
-        <span class="chip acc">수요</span>
-        <h3 class="h3 mt16">해외는 이미 큰 시장</h3>
-        <p class="body">
-          미국 70조원, 일본 2조원 규모입니다. 국내는 2,000억원 수준으로,
-          일본의 가구당 이용률만 따라가도 시장이 열 배가 됩니다.
-        </p>
-      </div>
-    </div>
-    <div class="callout mt32 rv" style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13)">
-      <h3 class="h3">세 조건이 겹치는 구간은 길지 않습니다. <em>지금이 매입 시기입니다.</em></h3>
-      <a class="btn btn-p" href="market.html">시장과 기회 자세히</a>
+      <div class="flowbar">저가 매입 <i>›</i> 고수익 운영 <i>›</i> 자산가치 상승 <i>›</i> STO 유동화 <i>›</i> 재투자</div>
+      <p class="note mt16">상기 개념도는 사업 구조의 이해를 돕기 위한 자료이며, 적용 Cap Rate와 발행 단위는 발행 시점의 감정평가 및 시장 상황에 따라 달라질 수 있습니다.</p>
     </div>
   </div>
 </section>
 
+<!-- ============ 왜 지금인가 (요약) ============ -->
 <section class="sec">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">실증 <em>Track Record</em></p>
-      <h2 class="h2">계획이 아니라 <em>이미 확보한 물건</em>입니다</h2>
-      <p class="lead">
-        매물 수집부터 매입까지 다섯 단계를 거칩니다. 월 100만 건을 훑어 500건을 현장 실사하고, 그중 세 건만 삽니다.
-      </p>
+      <p class="eyebrow">Why Now <em>Chapter 01</em></p>
+      <h2 class="h2">부동산의 저가 매수 국면과, 이제 막 열린 공유창고 시장</h2>
+      <p class="lead">두 개의 흐름이 같은 시점에 겹쳤습니다. 하나만으로도 기회지만, 함께 오는 일은 드뭅니다.</p>
     </div>
-
-    <div class="funnel rv">
-      <div class="fn"><div class="fn-n">100<small>만 건</small></div><div class="fn-l">AI 크롤링</div><div class="fn-s">부동산 사이트 30여 곳 자동 수집</div></div>
-      <div class="fn"><div class="fn-n">1<small>만 건</small></div><div class="fn-l">1차 필터</div><div class="fn-s">가격·면적·용도 조건 자동 선별</div></div>
-      <div class="fn"><div class="fn-n">500<small>건</small></div><div class="fn-l">현장 실사</div><div class="fn-s">층고·기둥·진입 동선 직접 확인</div></div>
-      <div class="fn"><div class="fn-n">30<small>건</small></div><div class="fn-l">투자 심의</div><div class="fn-s">감정가 대비·회수기간 검증</div></div>
-      <div class="fn"><div class="fn-n">3<small>건</small></div><div class="fn-l">최종 매입</div><div class="fn-s">기준 통과 물건만 계약</div></div>
-    </div>
-
-    <div class="g g-32 mt32">
-      <div class="card rv">
-        <p class="tbl-lbl">확보한 물건 3건</p>
-        <div class="kv">
-          <div class="kv-i"><span class="kv-k">일산 엠시티타워 · 경기 고양시</span><span class="kv-v">5.0억</span></div>
-          <div class="kv-i"><span class="kv-k">화성 송산시티 L-Tower · 경기 화성시</span><span class="kv-v">5.0억</span></div>
-          <div class="kv-i"><span class="kv-k">강동 로데오팰리스 · 서울 강동구</span><span class="kv-v">8.0억</span></div>
-          <div class="kv-i"><span class="kv-k"><b>최초 분양가 합계 85.7억 → 투자금 합계</b></span><span class="kv-v acc">18.0억</span></div>
-        </div>
-        <p class="body mt16">
-          세 건 모두 최초 분양가의 절반 수준까지 떨어진 감정가에서, 다시 그보다 낮은 가격에 매입했습니다.
-          가격보다 입지를 우선해 잡은 앵커 물건이라 표준 기준보다는 투입이 큽니다.
-        </p>
-        <a class="btn btn-n mt20" href="portfolio.html">물건별 상세 보기</a>
+    <div class="g g3 rv">
+      <div class="card">
+        <span class="nbadge">1</span>
+        <h3 class="h3 mt16">한국 침투율 아직 <em>0.1%</em></h3>
+        <p class="body">미국은 10가구당 1가구가 공유창고를 씁니다(10.3%). 일본은 2.1%, 한국은 0.1% — 격차만큼의 성장 여력이 그대로 남아 있습니다.</p>
       </div>
-      <div class="card acc rv" data-delay="80">
-        <p class="tbl-lbl">확장 소싱 기준선</p>
-        <h3 class="h3">감정가 20% 이하<br>전용 평당 총투입 650만원</h3>
-        <p class="body mt12">
-          앞으로 늘려갈 물건은 이 두 줄을 넘기지 않는 선에서만 삽니다.
-          두 기준을 함께 걸어야 싼 가격에 산 뒤 시공비가 튀는 상황을 막을 수 있습니다.
-        </p>
+      <div class="card">
+        <span class="nbadge">2</span>
+        <h3 class="h3 mt16">2030년 <em>1조 원</em> 시장 전망</h3>
+        <p class="body">2015년 2.5억 원에서 출발한 국내 시장이 2025년 2,000억 원을 넘어섰고, 2030년에는 1조 원 규모가 예상됩니다. 5년 만에 5배입니다.</p>
+      </div>
+      <div class="card">
+        <span class="nbadge">3</span>
+        <h3 class="h3 mt16">건축법 개정으로 <em>제도 기반</em> 확보</h3>
+        <p class="body">2025년 8월 26일 건축법 시행령 개정으로 「공유보관시설」이 제2종 근린생활시설에 신설됐습니다. 도심 설치 근거가 생겼고, 철거 리스크는 사라졌습니다.</p>
       </div>
     </div>
+    <div class="mt24 rv"><a class="btn btn-o" href="market.html">01 · 왜 지금인가 자세히 보기</a></div>
   </div>
 </section>
 
-<section class="sec tinted">
+<!-- ============ 검증된 실행 (요약) ============ -->
+<section class="sec warm">
   <div class="wrap">
-    <div class="sec-head rv">
-      <p class="eyebrow">5개년 계획 <em>2026 → 2030</em></p>
-      <h2 class="h2">2026년 30개로 시작해<br><em>2030년 430개</em>까지 갑니다</h2>
-      <p class="lead">
-        첫해는 매입과 시공만 하는 해라 적자입니다. 발행이 시작되는 2027년에 흑자로 돌아섭니다.
-      </p>
-    </div>
-
-    <div class="g g-32">
-      <div class="card rv">
-        <p class="tbl-lbl">연도별 운영 매장 수 (개)</p>
-        <div class="cols">
-          <div class="col-i"><span class="col-n">30</span><span class="col-b" data-h="10px"></span><span class="col-y">2026</span></div>
-          <div class="col-i"><span class="col-n">130</span><span class="col-b" data-h="42px" data-delay="90"></span><span class="col-y">2027</span></div>
-          <div class="col-i"><span class="col-n">230</span><span class="col-b" data-h="75px" data-delay="180"></span><span class="col-y">2028</span></div>
-          <div class="col-i"><span class="col-n">330</span><span class="col-b" data-h="107px" data-delay="270"></span><span class="col-y">2029</span></div>
-          <div class="col-i on"><span class="col-n">430</span><span class="col-b" data-h="140px" data-delay="360"></span><span class="col-y">2030</span></div>
+    <div class="g g-32 g18 ai">
+      <div class="rv">
+        <p class="eyebrow">Proven Execution <em>Chapter 03</em></p>
+        <h2 class="h2 mt12">계획이 아니라, 이미 매입한 3건으로 검증했습니다</h2>
+        <p class="lead mt12">일산 엠시티타워 · 화성 송산시티 L-Tower · 강동 로데오팰리스. 표준 회수기간 2.4년을 잡았는데, 실측 3건은 1.4년에서 2.7년 사이 — 평균 1.9년으로 오히려 더 짧게 나왔습니다.</p>
+        <div class="stats mt24" style="border-bottom:0">
+          <div><div class="stat-k">총 투자금 (CAPEX)</div><div class="stat-v num">15.2<small>억 원</small></div></div>
+          <div><div class="stat-k">전용면적 합계</div><div class="stat-v num">188.7<small>평</small></div></div>
+          <div><div class="stat-k">예상 연매출 합계</div><div class="stat-v num">7.94<small>억 원</small></div></div>
+          <div><div class="stat-k">평균 회수기간</div><div class="stat-v acc num">1.9<small>년</small></div></div>
         </div>
+        <div class="mt24"><a class="btn btn-o" href="execution.html">03 · 검증된 실행 자세히 보기</a></div>
       </div>
-      <div class="card ink rv" data-delay="80">
-        <p class="tbl-lbl" style="color:rgba(255,255,255,.45)">5년 누계</p>
-        <div class="kv">
-          <div class="kv-i"><span class="kv-k">흑자 전환</span><span class="kv-v">2027년</span></div>
-          <div class="kv-i"><span class="kv-k">5년 누적 순이익</span><span class="kv-v acc">4,480억</span></div>
-          <div class="kv-i"><span class="kv-k">누적 발행 규모</span><span class="kv-v">8,409억</span></div>
-          <div class="kv-i"><span class="kv-k">발행 개시</span><span class="kv-v">2027년 2월</span></div>
-          <div class="kv-i"><span class="kv-k">정기 발행</span><span class="kv-v">매월 6개 매장</span></div>
+      <div class="g g14 rv">
+        <div class="card" style="padding:18px 22px">
+          <div class="fx jb ai g10"><b>일산 엠시티타워</b><span class="chip acc">회수 1.4년</span></div>
+          <p class="small mt8">전용 71평 · CAPEX 3.93억 · 예상 연매출 2.90억</p>
         </div>
-        <a class="btn btn-p mt20" href="financials.html">손익과 민감도 보기</a>
+        <div class="card" style="padding:18px 22px">
+          <div class="fx jb ai g10"><b>화성 송산시티 L-Tower</b><span class="chip acc">회수 1.8년</span></div>
+          <p class="small mt8">전용 57.7평 · CAPEX 4.40억 · 예상 연매출 2.45억</p>
+        </div>
+        <div class="card" style="padding:18px 22px">
+          <div class="fx jb ai g10"><b>강동 로데오팰리스 B103</b><span class="chip acc">회수 2.7년</span></div>
+          <p class="small mt8">전용 60평 · CAPEX 6.90억 · 예상 연매출 2.59억</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ============ 5개년 계획 (요약) ============ -->
 <section class="sec">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow">역할 분담 <em>Who Does What</em></p>
-      <h2 class="h2">자산은 HMK가 만들고,<br><em>금융 구조는 파트너와 함께합니다</em></h2>
+      <p class="eyebrow">Five-Year Plan <em>Chapter 04 · 05</em></p>
+      <h2 class="h2">30개에서 430개로 — 숫자가 만들어지는 순서</h2>
+      <p class="lead">2026년 수도권 30개로 시작해 2027년부터 매년 100개씩 늘립니다. 매장이 늘면 발행이 늘고, 발행이 늘면 재투자 여력이 커집니다.</p>
     </div>
-    <div class="g g3">
+    <div class="g g-32 g18">
       <div class="card rv">
-        <span class="chip nv">ASSET</span>
-        <h3 class="h3 mt16">HMK 스토리지</h3>
-        <p class="body">
-          매입, 시공, 운영을 한 주체가 모두 맡습니다. 가맹 방식이 아니라 직접 소유·직접 운영이라
-          가맹 수수료가 없고, 자산과 운영이 한데 묶여 있어 발행이 가능합니다.
-        </p>
+        <p class="tbl-lbl">누적 매장 수 (개 · 목표치)</p>
+        <div class="cols c5">
+          <div class="col-i"><span class="col-n num">30</span><div class="col-b" data-h="11px"></div><span class="col-y">2026</span></div>
+          <div class="col-i"><span class="col-n num">130</span><div class="col-b" data-h="48px"></div><span class="col-y">2027</span></div>
+          <div class="col-i"><span class="col-n num">230</span><div class="col-b" data-h="86px"></div><span class="col-y">2028</span></div>
+          <div class="col-i"><span class="col-n num">330</span><div class="col-b" data-h="123px"></div><span class="col-y">2029</span></div>
+          <div class="col-i on"><span class="col-n num">430</span><div class="col-b" data-h="160px"></div><span class="col-y">2030</span></div>
+        </div>
       </div>
-      <div class="card rv" data-delay="70">
-        <span class="chip nv">FINANCE</span>
-        <h3 class="h3 mt16">금융 파트너</h3>
-        <p class="body">
-          가동률 70%를 넘긴 매장만 묶어 발행을 주관하고 유통시장을 엽니다.
-          자산 실사와 감정평가가 전제가 됩니다.
-        </p>
+      <div class="g g14 rv">
+        <div class="card cream">
+          <div class="kv">
+            <div class="kv-i"><span class="kv-k">세후 흑자전환</span><span class="kv-v acc num">2027년 (순이익 1,020억)</span></div>
+            <div class="kv-i"><span class="kv-k">5개년 총매출</span><span class="kv-v num">8,352억 원</span></div>
+            <div class="kv-i"><span class="kv-k">5년 누적 순이익</span><span class="kv-v num">4,480억 원</span></div>
+            <div class="kv-i"><span class="kv-k">4개년 STO 발행 누적</span><span class="kv-v num">8,409억 원 · 282 units</span></div>
+          </div>
+        </div>
+        <div class="fx g10 fw">
+          <a class="btn btn-o" href="financials.html">04 · 재무 계획</a>
+          <a class="btn btn-o" href="exit.html">05 · 회수 구조</a>
+        </div>
       </div>
-      <div class="card acc rv" data-delay="140">
-        <span class="chip acc">INVESTOR</span>
-        <h3 class="h3 mt16">투자자</h3>
-        <p class="body">
-          임대 현금흐름을 분기마다 배당받습니다. 원금 회수 경로는 매각 상환, 재감정 재발행,
-          유통시장 매도 세 가지입니다.
-        </p>
-      </div>
-    </div>
-    <div class="callout mt32 rv">
-      <h3 class="h3">협업 제안은 두 가지입니다.<br><em>발행·유통 주관</em>과 <em>1차 150억 조달</em>.</h3>
-      <a class="btn btn-p" href="partnership.html">협업 제안 보기</a>
     </div>
   </div>
 </section>
+
+<!-- ============ 목차 ============ -->
+<section class="sec warm">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Contents</p>
+      <h2 class="h2">사업계획서 순서 그대로 정리했습니다</h2>
+      <p class="lead">시장 · 사업모델 · 실행 실적 · 재무 · 회수 구조 · 추진 계획의 순서로 구성했습니다.</p>
+    </div>
+    <div class="g g2 rv">
+      <a class="card link-card toc-card" href="market.html">
+        <span class="nbadge">01</span>
+        <div>
+          <h3 class="h3">왜 지금인가</h3>
+          <p class="toc-en">Market Opportunity</p>
+          <p class="toc-topics">부동산 시장 진단 · 공유창고 시장 · 건축법 개정</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+      <a class="card link-card toc-card" href="business.html">
+        <span class="nbadge">02</span>
+        <div>
+          <h3 class="h3">무엇을 하는가</h3>
+          <p class="toc-en">Business Model</p>
+          <p class="toc-topics">AI 소싱 · 상품 설계 · 경쟁력 · 무인 운영</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+      <a class="card link-card toc-card" href="execution.html">
+        <span class="nbadge">03</span>
+        <div>
+          <h3 class="h3">검증된 실행</h3>
+          <p class="toc-en">Proven Execution</p>
+          <p class="toc-topics">보유 물건 3건 · 실측 단위 경제성</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+      <a class="card link-card toc-card" href="financials.html">
+        <span class="nbadge">04</span>
+        <div>
+          <h3 class="h3">재무 계획</h3>
+          <p class="toc-en">Financial Plan</p>
+          <p class="toc-topics">단위 경제성 · 매장 확장 · 5개년 손익</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+      <a class="card link-card toc-card" href="exit.html">
+        <span class="nbadge">05</span>
+        <div>
+          <h3 class="h3">회수 구조</h3>
+          <p class="toc-en">Exit Strategy</p>
+          <p class="toc-topics">STO 법제화 · 발행가치 산정 · 발행 스케줄</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+      <a class="card link-card toc-card" href="plan.html">
+        <span class="nbadge">06</span>
+        <div>
+          <h3 class="h3">사업 추진 계획</h3>
+          <p class="toc-en">Execution Plan</p>
+          <p class="toc-topics">소요자금 · 사업 경쟁력 · 추진 로드맵</p>
+          <span class="go">읽어 보기</span>
+        </div>
+      </a>
+    </div>
+    <a class="band nv mt16 rv" href="team.html" style="text-decoration:none">
+      <span><b>ORGANIZATION</b> — 조직도와 핵심 인력 8인의 프로필은 별도 페이지에 정리했습니다. 바로 보기 →</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 마무리 CTA ============ -->
+<section class="sec" style="overflow:hidden;position:relative">
+  <div class="plate-deco" aria-hidden="true">
+    <span class="dmd" style="right:-190px;bottom:-260px;width:430px;height:430px;background:var(--orange)"></span>
+    <span class="dmd" style="right:60px;top:-170px;width:290px;height:290px;background:var(--orange-bg)"></span>
+    <span class="dmd sm" style="right:390px;top:110px;width:56px;height:56px;background:var(--navy)"></span>
+  </div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="rv" style="max-width:700px">
+      <p class="eyebrow">Contact</p>
+      <h2 class="h2 mt12" style="font-size:clamp(26px,3.6vw,40px)">공실을 수익 자산으로 바꾸는 일,<br>함께 하시겠습니까.</h2>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="lead mt20">금융기관·증권사 협업, 투자 검토, 물건 매도 제안, 입점·임대 문의 — 어떤 형태의 논의든 열려 있습니다. 담당 임원이 직접 검토하고 답변드립니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="contact.html">사업 문의 · 협업 제안</a>
+        <a class="btn btn-o" href="team.html">조직과 핵심 인력 보기</a>
+      </div>
+      <p class="small mt20">담당 · 최시준 상무 (HMK 스토리지)</p>
+    </div>
+  </div>
+</section>
+<nav class="nextnav" aria-label="페이지 이동">
+  <div class="nextnav-in">
+    <a href="contact.html"><div class="k">← 이전</div><div class="t">문의</div></a>
+    <a href="market.html"><div class="k">다음 →</div><div class="t">01 · 왜 지금인가</div></a>
+  </div>
+</nav>
 </main>
-<nav class="nextnav" aria-label="페이지 이동"><div class="nextnav-in"><span></span><a href="business.html"><div class="k">다음</div><div class="t">사업 구조</div></a></div></nav>
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
       <div>
-        <div class="mark">
-          <span class="mark-cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span class="mark-tx"><b>HMK 스토리지</b><span>HMK Storage</span></span>
-        </div>
-        <p class="foot-d">무인 공유창고 부동산 · 토큰증권(STO) 사업.<br>매입부터 시공, 운영, 유동화까지 한 주체가 맡습니다.</p>
+        <img class="foot-logo" src="assets/logo-white.png" alt="HMK 스토리지 · HMK STORAGE" width="194" height="36">
+        <p class="foot-d">AI 소싱으로 확보한 자산을 무인 공유창고로 전환하고, 그 임대수익을 근거로 토큰증권을 발행하는 순환 구조를 만들고 있습니다.</p>
+        <p class="foot-note">본 사이트는 HMK 스토리지의 사업 소개를 목적으로 작성되었으며, 투자 권유 또는 청약 권유를 목적으로 하지 않습니다. 수록된 매출·수익률·재무 추정치는 계획 기준 예시로 실제 결과를 보장하지 않습니다. 무단 복제·배포를 금합니다.</p>
       </div>
       <div>
-        <h5>사업 구조</h5>
-        <ul><li><a href="business.html">사업 구조</a></li><li><a href="market.html">시장과 기회</a></li><li><a href="sourcing.html">AI 소싱</a></li><li><a href="portfolio.html">보유 물건</a></li></ul>
+        <h5>Business Plan</h5>
+        <ul><li><a href="market.html">01 · 왜 지금인가</a></li><li><a href="business.html">02 · 무엇을 하는가</a></li><li><a href="execution.html">03 · 검증된 실행</a></li><li><a href="financials.html">04 · 재무 계획</a></li><li><a href="exit.html">05 · 회수 구조</a></li><li><a href="plan.html">06 · 추진 계획</a></li></ul>
       </div>
       <div>
-        <h5>재무와 협업</h5>
-        <ul><li><a href="operation.html">운영 모델</a></li><li><a href="sto.html">STO 구조</a></li><li><a href="financials.html">재무 계획</a></li><li><a href="partnership.html">협업 제안</a></li></ul>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="team.html">조직과 핵심 인력</a></li>
+          <li><a href="contact.html">사업 문의 · 협업 제안</a></li>
+          <li><a href="index.html#cycle">사업 개념도</a></li>
+        </ul>
       </div>
     </div>
-    <p class="foot-note">본 사이트의 수치는 HMK 재무모델의 표준 매장 기준 계획치이며 실제 결과를 보장하지 않습니다. 발행 시기·규모·조건은 감정평가, 시장 상황, 주관 증권사와의 협의에 따라 확정됩니다. 본 자료는 투자 권유나 청약 유인을 목적으로 하지 않습니다.</p>
     <div class="foot-b">
-      <span>&copy; <span id="yr">2026</span> HMK홀딩스그룹 · HMK 스토리지</span>
-      <span>사업계획 자료 2026</span>
+      <span>© <span id="y">2026</span> HMK 스토리지 (HMK HOLDINGS STORAGE). All rights reserved.</span>
+      <span>HMK 홀딩스그룹 · Business Plan 2026</span>
     </div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
